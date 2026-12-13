@@ -1,0 +1,5188 @@
+{
+ "meta": {
+  "n_scenarios_in_pack": 150,
+  "n_scored_rows": 150,
+  "missing_ids": [],
+  "unknown_hyp_ids": [],
+  "tolerant": true,
+  "bootstrap": {
+   "resamples": 1000,
+   "seed": 0,
+   "unit": "scenario"
+  }
+ },
+ "rows": [
+  {
+   "id": "amt-001",
+   "category": "amount",
+   "difficulty": 1,
+   "condition": "clean",
+   "ref": "mera bill dedh sau rupaye ka hai",
+   "hyp": "मेरा बिल देड सो रुपाये का है",
+   "wer": 1.0,
+   "mer": 0.5714285714285714,
+   "slots": [
+    {
+     "type": "amount",
+     "value": "150",
+     "candidates": [],
+     "strict": false,
+     "lenient": false,
+     "silent_wrong": false,
+     "status": "missing",
+     "tolerant_candidates": [
+      "150"
+     ],
+     "tolerant_strict": true,
+     "tolerant_lenient": true,
+     "tolerant_silent_wrong": false,
+     "tolerant_status": "exact"
+    }
+   ],
+   "critical_fail": true,
+   "tolerant_critical_fail": false,
+   "conversions": [
+    [
+     "सो",
+     "sau"
+    ]
+   ]
+  },
+  {
+   "id": "amt-002",
+   "category": "amount",
+   "difficulty": 1,
+   "condition": "clean",
+   "ref": "isme sirf pachas rupaye lagenge",
+   "hyp": "इस में सेर्फ पच्च रूपाय लगेंगे",
+   "wer": 1.2,
+   "mer": 1.0,
+   "slots": [
+    {
+     "type": "amount",
+     "value": "50",
+     "candidates": [],
+     "strict": false,
+     "lenient": false,
+     "silent_wrong": false,
+     "status": "missing",
+     "tolerant_candidates": [],
+     "tolerant_strict": false,
+     "tolerant_lenient": false,
+     "tolerant_silent_wrong": false,
+     "tolerant_status": "missing"
+    }
+   ],
+   "critical_fail": true,
+   "tolerant_critical_fail": true,
+   "conversions": []
+  },
+  {
+   "id": "amt-003",
+   "category": "amount",
+   "difficulty": 1,
+   "condition": "clean",
+   "ref": "मेरा बिल ढाई सौ रुपये का आया है",
+   "hyp": "मेरा बिल भाई सो रुपे का आया है",
+   "wer": 0.375,
+   "mer": 0.25,
+   "slots": [
+    {
+     "type": "amount",
+     "value": "250",
+     "candidates": [],
+     "strict": false,
+     "lenient": false,
+     "silent_wrong": false,
+     "status": "missing",
+     "tolerant_candidates": [],
+     "tolerant_strict": false,
+     "tolerant_lenient": false,
+     "tolerant_silent_wrong": false,
+     "tolerant_status": "missing"
+    }
+   ],
+   "critical_fail": true,
+   "tolerant_critical_fail": true,
+   "conversions": []
+  },
+  {
+   "id": "amt-004",
+   "category": "amount",
+   "difficulty": 1,
+   "condition": "clean",
+   "ref": "kal ka kiraya paanch hazaar rupaye hai",
+   "hyp": "काल का किराया 5,000 रूपाये है",
+   "wer": 1.0,
+   "mer": 0.7142857142857143,
+   "slots": [
+    {
+     "type": "amount",
+     "value": "5000",
+     "candidates": [
+      "5000"
+     ],
+     "strict": true,
+     "lenient": true,
+     "silent_wrong": false,
+     "status": "exact",
+     "tolerant_candidates": [
+      "5000"
+     ],
+     "tolerant_strict": true,
+     "tolerant_lenient": true,
+     "tolerant_silent_wrong": false,
+     "tolerant_status": "exact"
+    }
+   ],
+   "critical_fail": false,
+   "tolerant_critical_fail": false,
+   "conversions": []
+  },
+  {
+   "id": "amt-005",
+   "category": "amount",
+   "difficulty": 2,
+   "condition": "clean",
+   "ref": "mujhe do lakh pachas hazaar ka loan chahiye",
+   "hyp": "मुजे दो लेएक पाचस हाजार का लों चाहे",
+   "wer": 1.0,
+   "mer": 0.5,
+   "slots": [
+    {
+     "type": "amount",
+     "value": "250000",
+     "candidates": [
+      "250000"
+     ],
+     "strict": true,
+     "lenient": true,
+     "silent_wrong": false,
+     "status": "exact",
+     "tolerant_candidates": [
+      "250000"
+     ],
+     "tolerant_strict": true,
+     "tolerant_lenient": true,
+     "tolerant_silent_wrong": false,
+     "tolerant_status": "exact"
+    }
+   ],
+   "critical_fail": false,
+   "tolerant_critical_fail": false,
+   "conversions": []
+  },
+  {
+   "id": "amt-006",
+   "category": "amount",
+   "difficulty": 2,
+   "condition": "clean",
+   "ref": "premium saadhe teen hazaar rupaye saal ka hai",
+   "hyp": "फ्रीम्यम साडे तीन हजार रुपाय साल का है",
+   "wer": 1.0,
+   "mer": 0.375,
+   "slots": [
+    {
+     "type": "amount",
+     "value": "3500",
+     "candidates": [
+      "3500"
+     ],
+     "strict": true,
+     "lenient": true,
+     "silent_wrong": false,
+     "status": "exact",
+     "tolerant_candidates": [
+      "3500",
+      "16"
+     ],
+     "tolerant_strict": true,
+     "tolerant_lenient": true,
+     "tolerant_silent_wrong": false,
+     "tolerant_status": "exact"
+    }
+   ],
+   "critical_fail": false,
+   "tolerant_critical_fail": false,
+   "conversions": [
+    [
+     "साल",
+     "solah"
+    ]
+   ]
+  },
+  {
+   "id": "amt-007",
+   "category": "amount",
+   "difficulty": 2,
+   "condition": "clean",
+   "ref": "unhone paune do lakh maange",
+   "hyp": "उनहुन पने 2 लैक मांगे",
+   "wer": 1.0,
+   "mer": 0.6,
+   "slots": [
+    {
+     "type": "amount",
+     "value": "175000",
+     "candidates": [
+      "175000"
+     ],
+     "strict": true,
+     "lenient": true,
+     "silent_wrong": false,
+     "status": "exact",
+     "tolerant_candidates": [
+      "175000"
+     ],
+     "tolerant_strict": true,
+     "tolerant_lenient": true,
+     "tolerant_silent_wrong": false,
+     "tolerant_status": "exact"
+    }
+   ],
+   "critical_fail": false,
+   "tolerant_critical_fail": false,
+   "conversions": []
+  },
+  {
+   "id": "amt-008",
+   "category": "amount",
+   "difficulty": 1,
+   "condition": "clean",
+   "ref": "ek crore ki policy lena chahta hoon",
+   "hyp": "अख क्रोर की पोले से लेना चाता हूँँ",
+   "wer": 1.1428571428571428,
+   "mer": 1.0,
+   "slots": [
+    {
+     "type": "amount",
+     "value": "10000000",
+     "candidates": [
+      "10000000"
+     ],
+     "strict": true,
+     "lenient": true,
+     "silent_wrong": false,
+     "status": "exact",
+     "tolerant_candidates": [
+      "10000000"
+     ],
+     "tolerant_strict": true,
+     "tolerant_lenient": true,
+     "tolerant_silent_wrong": false,
+     "tolerant_status": "exact"
+    }
+   ],
+   "critical_fail": false,
+   "tolerant_critical_fail": false,
+   "conversions": []
+  },
+  {
+   "id": "amt-009",
+   "category": "amount",
+   "difficulty": 3,
+   "condition": "clean",
+   "ref": "kul milake sava lakh rupaye ban rahe hain",
+   "hyp": "कुल मिलाके सवा लेग रूपाये बान रहे हैं",
+   "wer": 1.0,
+   "mer": 0.625,
+   "slots": [
+    {
+     "type": "amount",
+     "value": "125000",
+     "candidates": [],
+     "strict": false,
+     "lenient": false,
+     "silent_wrong": false,
+     "status": "missing",
+     "tolerant_candidates": [
+      "125000"
+     ],
+     "tolerant_strict": true,
+     "tolerant_lenient": true,
+     "tolerant_silent_wrong": false,
+     "tolerant_status": "exact"
+    }
+   ],
+   "critical_fail": true,
+   "tolerant_critical_fail": false,
+   "conversions": [
+    [
+     "लेग",
+     "lakh"
+    ]
+   ]
+  },
+  {
+   "id": "amt-010",
+   "category": "amount",
+   "difficulty": 2,
+   "condition": "clean",
+   "ref": "मुझे बारह हज़ार पाँच सौ रुपये वापस चाहिए",
+   "hyp": "मुजी बारे हाजार पाज सो रुपे वापस चाहिए",
+   "wer": 0.75,
+   "mer": 0.5,
+   "slots": [
+    {
+     "type": "amount",
+     "value": "12500",
+     "candidates": [
+      "1000"
+     ],
+     "strict": false,
+     "lenient": false,
+     "silent_wrong": true,
+     "status": "wrong",
+     "tolerant_candidates": [
+      "1000"
+     ],
+     "tolerant_strict": false,
+     "tolerant_lenient": false,
+     "tolerant_silent_wrong": true,
+     "tolerant_status": "wrong"
+    }
+   ],
+   "critical_fail": true,
+   "tolerant_critical_fail": true,
+   "conversions": []
+  },
+  {
+   "id": "amt-011",
+   "category": "amount",
+   "difficulty": 3,
+   "condition": "clean",
+   "ref": "EMI dhai hazaar ki hai, teen mahine ki baaki",
+   "hyp": "ایمائی ٹھائی ہزار کی ہے تین مہینے کی باقی",
+   "wer": 1.0,
+   "mer": 1.0,
+   "slots": [
+    {
+     "type": "amount",
+     "value": "2500",
+     "candidates": [],
+     "strict": false,
+     "lenient": false,
+     "silent_wrong": false,
+     "status": "missing",
+     "tolerant_candidates": [],
+     "tolerant_strict": false,
+     "tolerant_lenient": false,
+     "tolerant_silent_wrong": false,
+     "tolerant_status": "missing"
+    }
+   ],
+   "critical_fail": true,
+   "tolerant_critical_fail": true,
+   "conversions": []
+  },
+  {
+   "id": "amt-012",
+   "category": "amount",
+   "difficulty": 2,
+   "condition": "clean",
+   "ref": "2 lakh 50 hazaar rupaye ka transfer karna hai",
+   "hyp": "तुलक पोजित हजार रूपाये का त्रान्स्फर करना है",
+   "wer": 1.0,
+   "mer": 0.6666666666666666,
+   "slots": [
+    {
+     "type": "amount",
+     "value": "250000",
+     "candidates": [
+      "1000"
+     ],
+     "strict": false,
+     "lenient": false,
+     "silent_wrong": true,
+     "status": "wrong",
+     "tolerant_candidates": [
+      "1000"
+     ],
+     "tolerant_strict": false,
+     "tolerant_lenient": false,
+     "tolerant_silent_wrong": true,
+     "tolerant_status": "wrong"
+    }
+   ],
+   "critical_fail": true,
+   "tolerant_critical_fail": true,
+   "conversions": []
+  },
+  {
+   "id": "amt-013",
+   "category": "amount",
+   "difficulty": 2,
+   "condition": "clean",
+   "ref": "total 1,250 rupees ho gaye",
+   "hyp": "तोटल 1250 रुपीज होगे",
+   "wer": 1.0,
+   "mer": 0.8,
+   "slots": [
+    {
+     "type": "amount",
+     "value": "1250",
+     "candidates": [],
+     "strict": false,
+     "lenient": false,
+     "silent_wrong": false,
+     "status": "missing",
+     "tolerant_candidates": [],
+     "tolerant_strict": false,
+     "tolerant_lenient": false,
+     "tolerant_silent_wrong": false,
+     "tolerant_status": "missing"
+    }
+   ],
+   "critical_fail": true,
+   "tolerant_critical_fail": true,
+   "conversions": []
+  },
+  {
+   "id": "amt-014",
+   "category": "amount",
+   "difficulty": 3,
+   "condition": "clean",
+   "ref": "saadhe teen lakh mein gaadi nikal jayegi",
+   "hyp": "सारे तीन लेख में गारी निकल जाएगी",
+   "wer": 1.0,
+   "mer": 0.8571428571428571,
+   "slots": [
+    {
+     "type": "amount",
+     "value": "350000",
+     "candidates": [],
+     "strict": false,
+     "lenient": false,
+     "silent_wrong": false,
+     "status": "missing",
+     "tolerant_candidates": [
+      "350000"
+     ],
+     "tolerant_strict": true,
+     "tolerant_lenient": true,
+     "tolerant_silent_wrong": false,
+     "tolerant_status": "exact"
+    }
+   ],
+   "critical_fail": true,
+   "tolerant_critical_fail": false,
+   "conversions": [
+    [
+     "सारे",
+     "saadhe"
+    ],
+    [
+     "लेख",
+     "lakh"
+    ]
+   ]
+  },
+  {
+   "id": "amt-015",
+   "category": "amount",
+   "difficulty": 2,
+   "condition": "clean",
+   "ref": "paanch sau ka recharge karwa do",
+   "hyp": "पांज सो कारी चाज कार्वादो",
+   "wer": 1.0,
+   "mer": 1.0,
+   "slots": [
+    {
+     "type": "amount",
+     "value": "500",
+     "candidates": [],
+     "strict": false,
+     "lenient": false,
+     "silent_wrong": false,
+     "status": "missing",
+     "tolerant_candidates": [],
+     "tolerant_strict": false,
+     "tolerant_lenient": false,
+     "tolerant_silent_wrong": false,
+     "tolerant_status": "missing"
+    }
+   ],
+   "critical_fail": true,
+   "tolerant_critical_fail": true,
+   "conversions": []
+  },
+  {
+   "id": "amt-016",
+   "category": "amount",
+   "difficulty": 1,
+   "condition": "clean",
+   "ref": "₹750 ka coupon laga hua hai",
+   "hyp": "750 रूपीज का कुपों लगा हूँआ है",
+   "wer": 1.0,
+   "mer": 0.8571428571428571,
+   "slots": [
+    {
+     "type": "amount",
+     "value": "750",
+     "candidates": [],
+     "strict": false,
+     "lenient": false,
+     "silent_wrong": false,
+     "status": "missing",
+     "tolerant_candidates": [],
+     "tolerant_strict": false,
+     "tolerant_lenient": false,
+     "tolerant_silent_wrong": false,
+     "tolerant_status": "missing"
+    }
+   ],
+   "critical_fail": true,
+   "tolerant_critical_fail": true,
+   "conversions": []
+  },
+  {
+   "id": "amt-017",
+   "category": "amount",
+   "difficulty": 3,
+   "condition": "clean",
+   "ref": "ek lakh paintalis hazaar rupaye salary hai meri",
+   "hyp": "ایک لیکھ 45 ہزار روپائے سیلیری ہے مری",
+   "wer": 1.0,
+   "mer": 1.0,
+   "slots": [
+    {
+     "type": "amount",
+     "value": "145000",
+     "candidates": [],
+     "strict": false,
+     "lenient": false,
+     "silent_wrong": false,
+     "status": "missing",
+     "tolerant_candidates": [],
+     "tolerant_strict": false,
+     "tolerant_lenient": false,
+     "tolerant_silent_wrong": false,
+     "tolerant_status": "missing"
+    }
+   ],
+   "critical_fail": true,
+   "tolerant_critical_fail": true,
+   "conversions": []
+  },
+  {
+   "id": "amt-018",
+   "category": "amount",
+   "difficulty": 2,
+   "condition": "clean",
+   "ref": "dedh hazaar se zyada nahi de sakta",
+   "hyp": "देड हाजार से ज्यादा नहीं दे सकता",
+   "wer": 1.0,
+   "mer": 0.5714285714285714,
+   "slots": [
+    {
+     "type": "amount",
+     "value": "1500",
+     "candidates": [
+      "1500"
+     ],
+     "strict": true,
+     "lenient": true,
+     "silent_wrong": false,
+     "status": "exact",
+     "tolerant_candidates": [
+      "1500"
+     ],
+     "tolerant_strict": true,
+     "tolerant_lenient": true,
+     "tolerant_silent_wrong": false,
+     "tolerant_status": "exact"
+    }
+   ],
+   "critical_fail": false,
+   "tolerant_critical_fail": false,
+   "conversions": []
+  },
+  {
+   "id": "amt-019",
+   "category": "amount",
+   "difficulty": 3,
+   "condition": "clean",
+   "ref": "डेढ़ लाख रुपये की FD karwani hai",
+   "hyp": "देर लात रुपै की अप्टी कर्वानी है",
+   "wer": 0.8571428571428571,
+   "mer": 0.5714285714285714,
+   "slots": [
+    {
+     "type": "amount",
+     "value": "150000",
+     "candidates": [],
+     "strict": false,
+     "lenient": false,
+     "silent_wrong": false,
+     "status": "missing",
+     "tolerant_candidates": [],
+     "tolerant_strict": false,
+     "tolerant_lenient": false,
+     "tolerant_silent_wrong": false,
+     "tolerant_status": "missing"
+    }
+   ],
+   "critical_fail": true,
+   "tolerant_critical_fail": true,
+   "conversions": []
+  },
+  {
+   "id": "amt-020",
+   "category": "amount",
+   "difficulty": 2,
+   "condition": "clean",
+   "ref": "do sau pachas rupaye extra charge lagega",
+   "hyp": "250 रूपाए एकस्ट चाज लगेगा",
+   "wer": 1.0,
+   "mer": 0.8571428571428571,
+   "slots": [
+    {
+     "type": "amount",
+     "value": "250",
+     "candidates": [
+      "250"
+     ],
+     "strict": true,
+     "lenient": true,
+     "silent_wrong": false,
+     "status": "exact",
+     "tolerant_candidates": [
+      "250"
+     ],
+     "tolerant_strict": true,
+     "tolerant_lenient": true,
+     "tolerant_silent_wrong": false,
+     "tolerant_status": "exact"
+    }
+   ],
+   "critical_fail": false,
+   "tolerant_critical_fail": false,
+   "conversions": []
+  },
+  {
+   "id": "amt-021",
+   "category": "amount",
+   "difficulty": 3,
+   "condition": "clean",
+   "ref": "ek crore pachas lakh ka project hai",
+   "hyp": "अग्क्रोर पच्छास लेग का प्रजेक्त है",
+   "wer": 1.0,
+   "mer": 0.8571428571428571,
+   "slots": [
+    {
+     "type": "amount",
+     "value": "15000000",
+     "candidates": [],
+     "strict": false,
+     "lenient": false,
+     "silent_wrong": false,
+     "status": "missing",
+     "tolerant_candidates": [],
+     "tolerant_strict": false,
+     "tolerant_lenient": false,
+     "tolerant_silent_wrong": false,
+     "tolerant_status": "missing"
+    }
+   ],
+   "critical_fail": true,
+   "tolerant_critical_fail": true,
+   "conversions": []
+  },
+  {
+   "id": "amt-022",
+   "category": "amount",
+   "difficulty": 2,
+   "condition": "clean",
+   "ref": "sirf nau sau ninyanave mein mil jayega",
+   "hyp": "सर्फ नोस्व निन्यन भे में मिल जाएगा",
+   "wer": 1.0,
+   "mer": 1.0,
+   "slots": [
+    {
+     "type": "amount",
+     "value": "999",
+     "candidates": [],
+     "strict": false,
+     "lenient": false,
+     "silent_wrong": false,
+     "status": "missing",
+     "tolerant_candidates": [],
+     "tolerant_strict": false,
+     "tolerant_lenient": false,
+     "tolerant_silent_wrong": false,
+     "tolerant_status": "missing"
+    }
+   ],
+   "critical_fail": true,
+   "tolerant_critical_fail": true,
+   "conversions": []
+  },
+  {
+   "id": "amt-023",
+   "category": "amount",
+   "difficulty": 1,
+   "condition": "clean",
+   "ref": "sau rupaye de dijiye",
+   "hyp": "सो रुपाये दे दिजिये",
+   "wer": 1.0,
+   "mer": 0.75,
+   "slots": [
+    {
+     "type": "amount",
+     "value": "100",
+     "candidates": [],
+     "strict": false,
+     "lenient": false,
+     "silent_wrong": false,
+     "status": "missing",
+     "tolerant_candidates": [],
+     "tolerant_strict": false,
+     "tolerant_lenient": false,
+     "tolerant_silent_wrong": false,
+     "tolerant_status": "missing"
+    }
+   ],
+   "critical_fail": true,
+   "tolerant_critical_fail": true,
+   "conversions": []
+  },
+  {
+   "id": "amt-024",
+   "category": "amount",
+   "difficulty": 3,
+   "condition": "clean",
+   "ref": "teen hazaar chaar sau paanch rupaye baaki hain",
+   "hyp": "3405 रूपाये बाखी हैं",
+   "wer": 1.0,
+   "mer": 0.75,
+   "slots": [
+    {
+     "type": "amount",
+     "value": "3405",
+     "candidates": [
+      "3405"
+     ],
+     "strict": true,
+     "lenient": true,
+     "silent_wrong": false,
+     "status": "exact",
+     "tolerant_candidates": [
+      "3405"
+     ],
+     "tolerant_strict": true,
+     "tolerant_lenient": true,
+     "tolerant_silent_wrong": false,
+     "tolerant_status": "exact"
+    }
+   ],
+   "critical_fail": false,
+   "tolerant_critical_fail": false,
+   "conversions": []
+  },
+  {
+   "id": "amt-025",
+   "category": "amount",
+   "difficulty": 2,
+   "condition": "clean",
+   "ref": "saadhe paanch sau rupaye mein ho jayega",
+   "hyp": "सारे पाच्छ सो रुपाये में हो जाएगा",
+   "wer": 1.0,
+   "mer": 0.8571428571428571,
+   "slots": [
+    {
+     "type": "amount",
+     "value": "550",
+     "candidates": [],
+     "strict": false,
+     "lenient": false,
+     "silent_wrong": false,
+     "status": "missing",
+     "tolerant_candidates": [],
+     "tolerant_strict": false,
+     "tolerant_lenient": false,
+     "tolerant_silent_wrong": false,
+     "tolerant_status": "missing"
+    }
+   ],
+   "critical_fail": true,
+   "tolerant_critical_fail": true,
+   "conversions": []
+  },
+  {
+   "id": "amt-026",
+   "category": "amount",
+   "difficulty": 3,
+   "condition": "clean",
+   "ref": "2.5 lakh ka limit approve hua hai",
+   "hyp": "तो 2.5 लग का लिमित अप्रूव हूँआ है",
+   "wer": 0.875,
+   "mer": 0.8571428571428571,
+   "slots": [
+    {
+     "type": "amount",
+     "value": "250000",
+     "candidates": [],
+     "strict": false,
+     "lenient": false,
+     "silent_wrong": false,
+     "status": "missing",
+     "tolerant_candidates": [],
+     "tolerant_strict": false,
+     "tolerant_lenient": false,
+     "tolerant_silent_wrong": false,
+     "tolerant_status": "missing"
+    }
+   ],
+   "critical_fail": true,
+   "tolerant_critical_fail": true,
+   "conversions": []
+  },
+  {
+   "id": "amt-027",
+   "category": "amount",
+   "difficulty": 2,
+   "condition": "clean",
+   "ref": "बीस हज़ार रुपये महीने का खर्चा है",
+   "hyp": "20,000 रोपे महीने का खर्जा है",
+   "wer": 0.5714285714285714,
+   "mer": 0.5714285714285714,
+   "slots": [
+    {
+     "type": "amount",
+     "value": "20000",
+     "candidates": [],
+     "strict": false,
+     "lenient": false,
+     "silent_wrong": false,
+     "status": "missing",
+     "tolerant_candidates": [
+      "20000"
+     ],
+     "tolerant_strict": true,
+     "tolerant_lenient": true,
+     "tolerant_silent_wrong": false,
+     "tolerant_status": "exact"
+    }
+   ],
+   "critical_fail": true,
+   "tolerant_critical_fail": false,
+   "conversions": [
+    [
+     "रोपे",
+     "rupaye"
+    ]
+   ]
+  },
+  {
+   "id": "amt-028",
+   "category": "amount",
+   "difficulty": 3,
+   "condition": "clean",
+   "ref": "twenty five thousand rupees ka refund aaya",
+   "hyp": "Rs. 25,000 Karifund Aya",
+   "wer": 1.0,
+   "mer": 0.8571428571428571,
+   "slots": [
+    {
+     "type": "amount",
+     "value": "25000",
+     "candidates": [
+      "25000"
+     ],
+     "strict": true,
+     "lenient": true,
+     "silent_wrong": false,
+     "status": "exact",
+     "tolerant_candidates": [
+      "25000"
+     ],
+     "tolerant_strict": true,
+     "tolerant_lenient": true,
+     "tolerant_silent_wrong": false,
+     "tolerant_status": "exact"
+    }
+   ],
+   "critical_fail": false,
+   "tolerant_critical_fail": false,
+   "conversions": []
+  },
+  {
+   "id": "amt-029",
+   "category": "amount",
+   "difficulty": 2,
+   "condition": "clean",
+   "ref": "dhai lakh rupaye ka insurance cover hai",
+   "hyp": "दाई लक्रुपे का अईन्चुरन्स कवर है",
+   "wer": 1.0,
+   "mer": 0.7142857142857143,
+   "slots": [
+    {
+     "type": "amount",
+     "value": "250000",
+     "candidates": [],
+     "strict": false,
+     "lenient": false,
+     "silent_wrong": false,
+     "status": "missing",
+     "tolerant_candidates": [],
+     "tolerant_strict": false,
+     "tolerant_lenient": false,
+     "tolerant_silent_wrong": false,
+     "tolerant_status": "missing"
+    }
+   ],
+   "critical_fail": true,
+   "tolerant_critical_fail": true,
+   "conversions": []
+  },
+  {
+   "id": "amt-030",
+   "category": "amount",
+   "difficulty": 3,
+   "condition": "clean",
+   "ref": "payment pachpan hazaar aath sau pachas rupaye ki thi",
+   "hyp": "फेमिन्त पच्पन फज्टार आट्सो पच्चस रुपाये की ती",
+   "wer": 1.0,
+   "mer": 0.7777777777777778,
+   "slots": [
+    {
+     "type": "amount",
+     "value": "55850",
+     "candidates": [
+      "25"
+     ],
+     "strict": false,
+     "lenient": false,
+     "silent_wrong": true,
+     "status": "wrong",
+     "tolerant_candidates": [
+      "25"
+     ],
+     "tolerant_strict": false,
+     "tolerant_lenient": false,
+     "tolerant_silent_wrong": true,
+     "tolerant_status": "wrong"
+    }
+   ],
+   "critical_fail": true,
+   "tolerant_critical_fail": true,
+   "conversions": []
+  },
+  {
+   "id": "ph-001",
+   "category": "phone",
+   "difficulty": 1,
+   "condition": "clean",
+   "ref": "mera number nau aath saat chhe paanch char teen do ek shunya hai",
+   "hyp": "मेरा नमर 9, 8, 7, 6, 5, 4, 3, 2, 1 शूने है",
+   "wer": 1.0,
+   "mer": 0.8461538461538461,
+   "slots": [
+    {
+     "type": "phone",
+     "value": "9876543210",
+     "candidates": [
+      "9876543210"
+     ],
+     "strict": true,
+     "lenient": true,
+     "silent_wrong": false,
+     "status": "exact",
+     "tolerant_candidates": [
+      "9876543210"
+     ],
+     "tolerant_strict": true,
+     "tolerant_lenient": true,
+     "tolerant_silent_wrong": false,
+     "tolerant_status": "exact"
+    }
+   ],
+   "critical_fail": false,
+   "tolerant_critical_fail": false,
+   "conversions": []
+  },
+  {
+   "id": "ph-002",
+   "category": "phone",
+   "difficulty": 1,
+   "condition": "clean",
+   "ref": "9876501234 pe call kar lijiye",
+   "hyp": "987 crore 65 lakh 1234 pe khol kar lijiye",
+   "wer": 1.2,
+   "mer": 1.2,
+   "slots": [
+    {
+     "type": "phone",
+     "value": "9876501234",
+     "candidates": [],
+     "strict": false,
+     "lenient": false,
+     "silent_wrong": false,
+     "status": "missing",
+     "tolerant_candidates": [],
+     "tolerant_strict": false,
+     "tolerant_lenient": false,
+     "tolerant_silent_wrong": false,
+     "tolerant_status": "missing"
+    }
+   ],
+   "critical_fail": true,
+   "tolerant_critical_fail": true,
+   "conversions": []
+  },
+  {
+   "id": "ph-003",
+   "category": "phone",
+   "difficulty": 2,
+   "condition": "clean",
+   "ref": "number hai nau aath double saat chhe paanch char teen do ek",
+   "hyp": "नम्ब है नु आट डबल साथ शे पांच चार तींदो एक",
+   "wer": 1.0,
+   "mer": 0.5,
+   "slots": [
+    {
+     "type": "phone",
+     "value": "9877654321",
+     "candidates": [],
+     "strict": false,
+     "lenient": false,
+     "silent_wrong": false,
+     "status": "missing",
+     "tolerant_candidates": [],
+     "tolerant_strict": false,
+     "tolerant_lenient": false,
+     "tolerant_silent_wrong": false,
+     "tolerant_status": "missing"
+    }
+   ],
+   "critical_fail": true,
+   "tolerant_critical_fail": true,
+   "conversions": []
+  },
+  {
+   "id": "ph-004",
+   "category": "phone",
+   "difficulty": 2,
+   "condition": "clean",
+   "ref": "मेरा नंबर नौ आठ आठ सात दो छह पाँच एक चार तीन है",
+   "hyp": "मेरे नम्बर नुवात अथ साथ दूख चेख फाज एक चार तीन है",
+   "wer": 0.6923076923076923,
+   "mer": 0.6923076923076923,
+   "slots": [
+    {
+     "type": "phone",
+     "value": "9887265143",
+     "candidates": [],
+     "strict": false,
+     "lenient": false,
+     "silent_wrong": false,
+     "status": "missing",
+     "tolerant_candidates": [],
+     "tolerant_strict": false,
+     "tolerant_lenient": false,
+     "tolerant_silent_wrong": false,
+     "tolerant_status": "missing"
+    }
+   ],
+   "critical_fail": true,
+   "tolerant_critical_fail": true,
+   "conversions": []
+  },
+  {
+   "id": "ph-005",
+   "category": "phone",
+   "difficulty": 2,
+   "condition": "clean",
+   "ref": "mera whatsapp number triple nine char aath do paanch saat chhe teen hai",
+   "hyp": "मैर वाट्साप नमवर प्रपल नाईचार आद्दुपान साथ शेटीन है",
+   "wer": 1.0,
+   "mer": 0.9230769230769231,
+   "slots": [
+    {
+     "type": "phone",
+     "value": "9994825763",
+     "candidates": [],
+     "strict": false,
+     "lenient": false,
+     "silent_wrong": false,
+     "status": "missing",
+     "tolerant_candidates": [],
+     "tolerant_strict": false,
+     "tolerant_lenient": false,
+     "tolerant_silent_wrong": false,
+     "tolerant_status": "missing"
+    }
+   ],
+   "critical_fail": true,
+   "tolerant_critical_fail": true,
+   "conversions": []
+  },
+  {
+   "id": "ph-006",
+   "category": "phone",
+   "difficulty": 2,
+   "condition": "clean",
+   "ref": "mera number plus nine one nine eight seven six five four three two one zero hai",
+   "hyp": "Mara number plus 919876543210 here.",
+   "wer": 0.875,
+   "mer": 0.875,
+   "slots": [
+    {
+     "type": "phone",
+     "value": "9876543210",
+     "candidates": [
+      "9876543210"
+     ],
+     "strict": true,
+     "lenient": true,
+     "silent_wrong": false,
+     "status": "exact",
+     "tolerant_candidates": [
+      "9876543210"
+     ],
+     "tolerant_strict": true,
+     "tolerant_lenient": true,
+     "tolerant_silent_wrong": false,
+     "tolerant_status": "exact"
+    }
+   ],
+   "critical_fail": false,
+   "tolerant_critical_fail": false,
+   "conversions": []
+  },
+  {
+   "id": "ph-007",
+   "category": "phone",
+   "difficulty": 2,
+   "condition": "clean",
+   "ref": "+91 98123 45678 pe message bhej do",
+   "hyp": "plus 9198,12345,678 pay message bejdu",
+   "wer": 1.0,
+   "mer": 0.75,
+   "slots": [
+    {
+     "type": "phone",
+     "value": "9812345678",
+     "candidates": [
+      "9812345678"
+     ],
+     "strict": true,
+     "lenient": true,
+     "silent_wrong": false,
+     "status": "exact",
+     "tolerant_candidates": [
+      "9812345678"
+     ],
+     "tolerant_strict": true,
+     "tolerant_lenient": true,
+     "tolerant_silent_wrong": false,
+     "tolerant_status": "exact"
+    }
+   ],
+   "critical_fail": false,
+   "tolerant_critical_fail": false,
+   "conversions": []
+  },
+  {
+   "id": "ph-008",
+   "category": "phone",
+   "difficulty": 3,
+   "condition": "clean",
+   "ref": "number likhiye nau chaar teen, ek do paanch, chhe saat aath nau",
+   "hyp": "No. 943-125-678",
+   "wer": 1.0,
+   "mer": 1.0,
+   "slots": [
+    {
+     "type": "phone",
+     "value": "9431256789",
+     "candidates": [],
+     "strict": false,
+     "lenient": false,
+     "silent_wrong": false,
+     "status": "missing",
+     "tolerant_candidates": [],
+     "tolerant_strict": false,
+     "tolerant_lenient": false,
+     "tolerant_silent_wrong": false,
+     "tolerant_status": "missing"
+    }
+   ],
+   "critical_fail": true,
+   "tolerant_critical_fail": true,
+   "conversions": []
+  },
+  {
+   "id": "ph-009",
+   "category": "phone",
+   "difficulty": 1,
+   "condition": "clean",
+   "ref": "call back karna 8 8 0 0 1 1 2 2 3 3 pe",
+   "hyp": "Call back current 8800-112-233 Pay.",
+   "wer": 0.8571428571428571,
+   "mer": 0.8571428571428571,
+   "slots": [
+    {
+     "type": "phone",
+     "value": "8800112233",
+     "candidates": [
+      "8800112233"
+     ],
+     "strict": true,
+     "lenient": true,
+     "silent_wrong": false,
+     "status": "exact",
+     "tolerant_candidates": [
+      "8800112233"
+     ],
+     "tolerant_strict": true,
+     "tolerant_lenient": true,
+     "tolerant_silent_wrong": false,
+     "tolerant_status": "exact"
+    }
+   ],
+   "critical_fail": false,
+   "tolerant_critical_fail": false,
+   "conversions": []
+  },
+  {
+   "id": "ph-010",
+   "category": "phone",
+   "difficulty": 3,
+   "condition": "clean",
+   "ref": "mera number saat double teen nau aath chhe do paanch ek char hai",
+   "hyp": "मर नम्ब साथ धबलती नो आच्छे डो पांचे ख्चार है",
+   "wer": 1.0,
+   "mer": 0.9230769230769231,
+   "slots": [
+    {
+     "type": "phone",
+     "value": "7339862514",
+     "candidates": [],
+     "strict": false,
+     "lenient": false,
+     "silent_wrong": false,
+     "status": "missing",
+     "tolerant_candidates": [],
+     "tolerant_strict": false,
+     "tolerant_lenient": false,
+     "tolerant_silent_wrong": false,
+     "tolerant_status": "missing"
+    }
+   ],
+   "critical_fail": true,
+   "tolerant_critical_fail": true,
+   "conversions": []
+  },
+  {
+   "id": "ph-011",
+   "category": "phone",
+   "difficulty": 1,
+   "condition": "clean",
+   "ref": "मेरा नंबर 9811122334 है",
+   "hyp": "मेरा नंबर ना अरब एक यासी करोर ग्यारा लाक बाइस, हाजार तीन सो चाँतीस है",
+   "wer": 3.0,
+   "mer": 3.0,
+   "slots": [
+    {
+     "type": "phone",
+     "value": "9811122334",
+     "candidates": [],
+     "strict": false,
+     "lenient": false,
+     "silent_wrong": false,
+     "status": "missing",
+     "tolerant_candidates": [],
+     "tolerant_strict": false,
+     "tolerant_lenient": false,
+     "tolerant_silent_wrong": false,
+     "tolerant_status": "missing"
+    }
+   ],
+   "critical_fail": true,
+   "tolerant_critical_fail": true,
+   "conversions": [
+    [
+     "बाइस",
+     "baais"
+    ],
+    [
+     "सो",
+     "sau"
+    ]
+   ]
+  },
+  {
+   "id": "ph-012",
+   "category": "phone",
+   "difficulty": 3,
+   "condition": "clean",
+   "ref": "alternate number triple chhe paanch double char teen do ek shunya hai",
+   "hyp": "अल्टनेत नम्वट्रिपल चेषे पाँज दबल चार तिंदू एक्षन्या है",
+   "wer": 1.0,
+   "mer": 0.8333333333333334,
+   "slots": [
+    {
+     "type": "phone",
+     "value": "6665443210",
+     "candidates": [],
+     "strict": false,
+     "lenient": false,
+     "silent_wrong": false,
+     "status": "missing",
+     "tolerant_candidates": [],
+     "tolerant_strict": false,
+     "tolerant_lenient": false,
+     "tolerant_silent_wrong": false,
+     "tolerant_status": "missing"
+    }
+   ],
+   "critical_fail": true,
+   "tolerant_critical_fail": true,
+   "conversions": []
+  },
+  {
+   "id": "ph-013",
+   "category": "phone",
+   "difficulty": 2,
+   "condition": "clean",
+   "ref": "number note kijiye chhe do teen, aath ek nau, saat paanch char shunya",
+   "hyp": "नमब नोट कीजी एचे दो टीन, आट एक नाव, साथ पाज चार शूने",
+   "wer": 1.0,
+   "mer": 0.5384615384615384,
+   "slots": [
+    {
+     "type": "phone",
+     "value": "6238197540",
+     "candidates": [],
+     "strict": false,
+     "lenient": false,
+     "silent_wrong": false,
+     "status": "missing",
+     "tolerant_candidates": [],
+     "tolerant_strict": false,
+     "tolerant_lenient": false,
+     "tolerant_silent_wrong": false,
+     "tolerant_status": "missing"
+    }
+   ],
+   "critical_fail": true,
+   "tolerant_critical_fail": true,
+   "conversions": [
+    [
+     "एचे",
+     "chhe"
+    ],
+    [
+     "नाव",
+     "november"
+    ]
+   ]
+  },
+  {
+   "id": "ph-014",
+   "category": "phone",
+   "difficulty": 3,
+   "condition": "clean",
+   "ref": "mera number double nau double aath saat chhe do ek teen char hai",
+   "hyp": "मैर नुम्बडबल नुबडबल आट साथ चे दो एक तीन चार है",
+   "wer": 1.0,
+   "mer": 0.5384615384615384,
+   "slots": [
+    {
+     "type": "phone",
+     "value": "9988762134",
+     "candidates": [],
+     "strict": false,
+     "lenient": false,
+     "silent_wrong": false,
+     "status": "missing",
+     "tolerant_candidates": [],
+     "tolerant_strict": false,
+     "tolerant_lenient": false,
+     "tolerant_silent_wrong": false,
+     "tolerant_status": "missing"
+    }
+   ],
+   "critical_fail": true,
+   "tolerant_critical_fail": true,
+   "conversions": [
+    [
+     "चे",
+     "chhe"
+    ]
+   ]
+  },
+  {
+   "id": "ph-015",
+   "category": "phone",
+   "difficulty": 2,
+   "condition": "clean",
+   "ref": "contact number 0 9 9 9 0 1 2 3 4 5 6 hai",
+   "hyp": "Contact number 09990123456 here.",
+   "wer": 0.8571428571428571,
+   "mer": 0.8571428571428571,
+   "slots": [
+    {
+     "type": "phone",
+     "value": "9990123456",
+     "candidates": [
+      "9990123456"
+     ],
+     "strict": true,
+     "lenient": true,
+     "silent_wrong": false,
+     "status": "exact",
+     "tolerant_candidates": [
+      "9990123456"
+     ],
+     "tolerant_strict": true,
+     "tolerant_lenient": true,
+     "tolerant_silent_wrong": false,
+     "tolerant_status": "exact"
+    }
+   ],
+   "critical_fail": false,
+   "tolerant_critical_fail": false,
+   "conversions": []
+  },
+  {
+   "id": "ph-016",
+   "category": "phone",
+   "difficulty": 1,
+   "condition": "clean",
+   "ref": "आप 9123456780 पर कॉल कर सकते हैं",
+   "hyp": "आप नावरब भारग करोर चाूँटीस लाक चपन हाजार साथसो आसी पर कोल कर सकते हैं",
+   "wer": 1.4285714285714286,
+   "mer": 1.4285714285714286,
+   "slots": [
+    {
+     "type": "phone",
+     "value": "9123456780",
+     "candidates": [],
+     "strict": false,
+     "lenient": false,
+     "silent_wrong": false,
+     "status": "missing",
+     "tolerant_candidates": [],
+     "tolerant_strict": false,
+     "tolerant_lenient": false,
+     "tolerant_silent_wrong": false,
+     "tolerant_status": "missing"
+    }
+   ],
+   "critical_fail": true,
+   "tolerant_critical_fail": true,
+   "conversions": []
+  },
+  {
+   "id": "ph-017",
+   "category": "phone",
+   "difficulty": 3,
+   "condition": "clean",
+   "ref": "mera naya number saat saat teen teen nau nau chhe chhe do do",
+   "hyp": "मेरा नया नमब साथ साथ तिन नो नो चे चे दो दो",
+   "wer": 1.0,
+   "mer": 0.7692307692307693,
+   "slots": [
+    {
+     "type": "phone",
+     "value": "7733996622",
+     "candidates": [],
+     "strict": false,
+     "lenient": false,
+     "silent_wrong": false,
+     "status": "missing",
+     "tolerant_candidates": [],
+     "tolerant_strict": false,
+     "tolerant_lenient": false,
+     "tolerant_silent_wrong": false,
+     "tolerant_status": "missing"
+    }
+   ],
+   "critical_fail": true,
+   "tolerant_critical_fail": true,
+   "conversions": [
+    [
+     "नो",
+     "nau"
+    ],
+    [
+     "नो",
+     "nau"
+    ],
+    [
+     "चे",
+     "chhe"
+    ],
+    [
+     "चे",
+     "chhe"
+    ]
+   ]
+  },
+  {
+   "id": "ph-018",
+   "category": "phone",
+   "difficulty": 2,
+   "condition": "clean",
+   "ref": "agent ka number hai nau shunya paanch teen ek char chhe aath saat do",
+   "hyp": "एजेंद का नमब है, नोशुने पांच तीने चार चे आट साथ दो",
+   "wer": 1.0,
+   "mer": 0.6428571428571429,
+   "slots": [
+    {
+     "type": "phone",
+     "value": "9053146872",
+     "candidates": [],
+     "strict": false,
+     "lenient": false,
+     "silent_wrong": false,
+     "status": "missing",
+     "tolerant_candidates": [],
+     "tolerant_strict": false,
+     "tolerant_lenient": false,
+     "tolerant_silent_wrong": false,
+     "tolerant_status": "missing"
+    }
+   ],
+   "critical_fail": true,
+   "tolerant_critical_fail": true,
+   "conversions": [
+    [
+     "नोशुने",
+     "shunya"
+    ],
+    [
+     "चे",
+     "chhe"
+    ]
+   ]
+  },
+  {
+   "id": "ph-019",
+   "category": "phone",
+   "difficulty": 3,
+   "condition": "clean",
+   "ref": "number hai plus 91, 70 14 25 36 98",
+   "hyp": "Number Hair plus 91, the 74 25th of October 2025 3698",
+   "wer": 0.8888888888888888,
+   "mer": 0.7777777777777778,
+   "slots": [
+    {
+     "type": "phone",
+     "value": "7014253698",
+     "candidates": [],
+     "strict": false,
+     "lenient": false,
+     "silent_wrong": false,
+     "status": "missing",
+     "tolerant_candidates": [],
+     "tolerant_strict": false,
+     "tolerant_lenient": false,
+     "tolerant_silent_wrong": false,
+     "tolerant_status": "missing"
+    }
+   ],
+   "critical_fail": true,
+   "tolerant_critical_fail": true,
+   "conversions": []
+  },
+  {
+   "id": "ph-020",
+   "category": "phone",
+   "difficulty": 2,
+   "condition": "clean",
+   "ref": "ghar ka number triple aath double paanch char teen shunya do ek",
+   "hyp": "गर का नमवर्ट्र्पल अद्बल पांस चार्टीन शूनिदुए",
+   "wer": 1.0,
+   "mer": 1.0,
+   "slots": [
+    {
+     "type": "phone",
+     "value": "8885543021",
+     "candidates": [],
+     "strict": false,
+     "lenient": false,
+     "silent_wrong": false,
+     "status": "missing",
+     "tolerant_candidates": [],
+     "tolerant_strict": false,
+     "tolerant_lenient": false,
+     "tolerant_silent_wrong": false,
+     "tolerant_status": "missing"
+    }
+   ],
+   "critical_fail": true,
+   "tolerant_critical_fail": true,
+   "conversions": []
+  },
+  {
+   "id": "td-001",
+   "category": "time-date",
+   "difficulty": 1,
+   "condition": "clean",
+   "ref": "meeting saadhe paanch baje hai",
+   "hyp": "मितिंग सारे पान्च बजे है",
+   "wer": 1.0,
+   "mer": 0.4,
+   "slots": [
+    {
+     "type": "time",
+     "value": "05:30",
+     "candidates": [
+      "05:00"
+     ],
+     "strict": false,
+     "lenient": false,
+     "silent_wrong": true,
+     "status": "wrong",
+     "tolerant_candidates": [
+      "05:30"
+     ],
+     "tolerant_strict": true,
+     "tolerant_lenient": true,
+     "tolerant_silent_wrong": false,
+     "tolerant_status": "exact"
+    }
+   ],
+   "critical_fail": true,
+   "tolerant_critical_fail": false,
+   "conversions": [
+    [
+     "सारे",
+     "saadhe"
+    ]
+   ]
+  },
+  {
+   "id": "td-002",
+   "category": "time-date",
+   "difficulty": 2,
+   "condition": "clean",
+   "ref": "subah saadhe paanch baje uthna hai",
+   "hyp": "सुब सारे पाच भजे उठना है",
+   "wer": 1.0,
+   "mer": 0.6666666666666666,
+   "slots": [
+    {
+     "type": "time",
+     "value": "05:30",
+     "candidates": [],
+     "strict": false,
+     "lenient": false,
+     "silent_wrong": false,
+     "status": "missing",
+     "tolerant_candidates": [
+      "05:30"
+     ],
+     "tolerant_strict": true,
+     "tolerant_lenient": true,
+     "tolerant_silent_wrong": false,
+     "tolerant_status": "exact"
+    }
+   ],
+   "critical_fail": true,
+   "tolerant_critical_fail": false,
+   "conversions": [
+    [
+     "सारे",
+     "saadhe"
+    ],
+    [
+     "भजे",
+     "baje"
+    ]
+   ]
+  },
+  {
+   "id": "td-003",
+   "category": "time-date",
+   "difficulty": 2,
+   "condition": "clean",
+   "ref": "shaam ko paune chhe baje aa jaana",
+   "hyp": "शाम को पाने चे बजे आजाना",
+   "wer": 1.0,
+   "mer": 0.7142857142857143,
+   "slots": [
+    {
+     "type": "time",
+     "value": "17:45",
+     "candidates": [],
+     "strict": false,
+     "lenient": false,
+     "silent_wrong": false,
+     "status": "missing",
+     "tolerant_candidates": [
+      "17:45"
+     ],
+     "tolerant_strict": true,
+     "tolerant_lenient": true,
+     "tolerant_silent_wrong": false,
+     "tolerant_status": "exact"
+    }
+   ],
+   "critical_fail": true,
+   "tolerant_critical_fail": false,
+   "conversions": [
+    [
+     "चे",
+     "chhe"
+    ],
+    [
+     "पाने",
+     "paune"
+    ]
+   ]
+  },
+  {
+   "id": "td-004",
+   "category": "time-date",
+   "difficulty": 2,
+   "condition": "clean",
+   "ref": "sava saat baje ki train hai",
+   "hyp": "साव सात बाजे की ट्रेन है",
+   "wer": 1.0,
+   "mer": 0.3333333333333333,
+   "slots": [
+    {
+     "type": "time",
+     "value": "07:15",
+     "candidates": [
+      "07:15"
+     ],
+     "strict": true,
+     "lenient": true,
+     "silent_wrong": false,
+     "status": "exact",
+     "tolerant_candidates": [
+      "07:15"
+     ],
+     "tolerant_strict": true,
+     "tolerant_lenient": true,
+     "tolerant_silent_wrong": false,
+     "tolerant_status": "exact"
+    }
+   ],
+   "critical_fail": false,
+   "tolerant_critical_fail": false,
+   "conversions": []
+  },
+  {
+   "id": "td-005",
+   "category": "time-date",
+   "difficulty": 1,
+   "condition": "clean",
+   "ref": "dedh baje tak ruk jaiye",
+   "hyp": "देद बजे ताक रूगजये",
+   "wer": 1.0,
+   "mer": 0.6,
+   "slots": [
+    {
+     "type": "time",
+     "value": "01:30",
+     "candidates": [
+      "01:30"
+     ],
+     "strict": true,
+     "lenient": true,
+     "silent_wrong": false,
+     "status": "exact",
+     "tolerant_candidates": [
+      "01:30"
+     ],
+     "tolerant_strict": true,
+     "tolerant_lenient": true,
+     "tolerant_silent_wrong": false,
+     "tolerant_status": "exact"
+    }
+   ],
+   "critical_fail": false,
+   "tolerant_critical_fail": false,
+   "conversions": []
+  },
+  {
+   "id": "td-006",
+   "category": "time-date",
+   "difficulty": 2,
+   "condition": "clean",
+   "ref": "dopahar dhai baje delivery aayegi",
+   "hyp": "दोपहर द्हाई बाजे दिलिवरी आएगी",
+   "wer": 1.0,
+   "mer": 0.6,
+   "slots": [
+    {
+     "type": "time",
+     "value": "14:30",
+     "candidates": [],
+     "strict": false,
+     "lenient": false,
+     "silent_wrong": false,
+     "status": "missing",
+     "tolerant_candidates": [],
+     "tolerant_strict": false,
+     "tolerant_lenient": false,
+     "tolerant_silent_wrong": false,
+     "tolerant_status": "missing"
+    }
+   ],
+   "critical_fail": true,
+   "tolerant_critical_fail": true,
+   "conversions": []
+  },
+  {
+   "id": "td-007",
+   "category": "time-date",
+   "difficulty": 2,
+   "condition": "clean",
+   "ref": "raat ke saadhe gyarah baje",
+   "hyp": "राद के साडे ग्यारब बजे",
+   "wer": 1.0,
+   "mer": 0.6,
+   "slots": [
+    {
+     "type": "time",
+     "value": "23:30",
+     "candidates": [],
+     "strict": false,
+     "lenient": false,
+     "silent_wrong": false,
+     "status": "missing",
+     "tolerant_candidates": [],
+     "tolerant_strict": false,
+     "tolerant_lenient": false,
+     "tolerant_silent_wrong": false,
+     "tolerant_status": "missing"
+    }
+   ],
+   "critical_fail": true,
+   "tolerant_critical_fail": true,
+   "conversions": []
+  },
+  {
+   "id": "td-008",
+   "category": "time-date",
+   "difficulty": 1,
+   "condition": "clean",
+   "ref": "10:30 pm pe flight hai",
+   "hyp": "10.30 PM बे फलाइट है",
+   "wer": 0.5,
+   "mer": 0.6,
+   "slots": [
+    {
+     "type": "time",
+     "value": "22:30",
+     "candidates": [
+      "22:30"
+     ],
+     "strict": true,
+     "lenient": true,
+     "silent_wrong": false,
+     "status": "exact",
+     "tolerant_candidates": [
+      "22:30"
+     ],
+     "tolerant_strict": true,
+     "tolerant_lenient": true,
+     "tolerant_silent_wrong": false,
+     "tolerant_status": "exact"
+    }
+   ],
+   "critical_fail": false,
+   "tolerant_critical_fail": false,
+   "conversions": []
+  },
+  {
+   "id": "td-009",
+   "category": "time-date",
+   "difficulty": 2,
+   "condition": "clean",
+   "ref": "appointment paanch march ko hai",
+   "hyp": "अपान्च मार्च को है",
+   "wer": 1.0,
+   "mer": 0.6,
+   "slots": [
+    {
+     "type": "date",
+     "value": "05-03",
+     "candidates": [],
+     "strict": false,
+     "lenient": false,
+     "silent_wrong": false,
+     "status": "missing",
+     "tolerant_candidates": [],
+     "tolerant_strict": false,
+     "tolerant_lenient": false,
+     "tolerant_silent_wrong": false,
+     "tolerant_status": "missing"
+    }
+   ],
+   "critical_fail": true,
+   "tolerant_critical_fail": true,
+   "conversions": []
+  },
+  {
+   "id": "td-010",
+   "category": "time-date",
+   "difficulty": 2,
+   "condition": "clean",
+   "ref": "pandrah august ko office band rahega",
+   "hyp": "अपन्द्र अंगस्त को अफिस बैंड रहेगा",
+   "wer": 1.0,
+   "mer": 1.0,
+   "slots": [
+    {
+     "type": "date",
+     "value": "15-08",
+     "candidates": [],
+     "strict": false,
+     "lenient": false,
+     "silent_wrong": false,
+     "status": "missing",
+     "tolerant_candidates": [],
+     "tolerant_strict": false,
+     "tolerant_lenient": false,
+     "tolerant_silent_wrong": false,
+     "tolerant_status": "missing"
+    }
+   ],
+   "critical_fail": true,
+   "tolerant_critical_fail": true,
+   "conversions": []
+  },
+  {
+   "id": "td-011",
+   "category": "time-date",
+   "difficulty": 2,
+   "condition": "clean",
+   "ref": "मेरा बर्थडे इक्कीस जनवरी को है",
+   "hyp": "मेरा बर्ठदे एकीस जनवरी को है",
+   "wer": 0.3333333333333333,
+   "mer": 0.3333333333333333,
+   "slots": [
+    {
+     "type": "date",
+     "value": "21-01",
+     "candidates": [],
+     "strict": false,
+     "lenient": false,
+     "silent_wrong": false,
+     "status": "missing",
+     "tolerant_candidates": [],
+     "tolerant_strict": false,
+     "tolerant_lenient": false,
+     "tolerant_silent_wrong": false,
+     "tolerant_status": "missing"
+    }
+   ],
+   "critical_fail": true,
+   "tolerant_critical_fail": true,
+   "conversions": []
+  },
+  {
+   "id": "td-012",
+   "category": "time-date",
+   "difficulty": 3,
+   "condition": "clean",
+   "ref": "Diwali ke baad, chaudah november ko payment due hai",
+   "hyp": "दिवाली के बात चदा नोवेंबर को फेमें दिव हैं",
+   "wer": 1.0,
+   "mer": 0.7777777777777778,
+   "slots": [
+    {
+     "type": "date",
+     "value": "14-11",
+     "candidates": [],
+     "strict": false,
+     "lenient": false,
+     "silent_wrong": false,
+     "status": "missing",
+     "tolerant_candidates": [],
+     "tolerant_strict": false,
+     "tolerant_lenient": false,
+     "tolerant_silent_wrong": false,
+     "tolerant_status": "missing"
+    }
+   ],
+   "critical_fail": true,
+   "tolerant_critical_fail": true,
+   "conversions": []
+  },
+  {
+   "id": "td-013",
+   "category": "time-date",
+   "difficulty": 2,
+   "condition": "clean",
+   "ref": "booking 25/12 ki hai",
+   "hyp": "बूकिं 2015 वेट से लवंटी तू की है",
+   "wer": 1.6,
+   "mer": 1.75,
+   "slots": [
+    {
+     "type": "date",
+     "value": "25-12",
+     "candidates": [],
+     "strict": false,
+     "lenient": false,
+     "silent_wrong": false,
+     "status": "missing",
+     "tolerant_candidates": [],
+     "tolerant_strict": false,
+     "tolerant_lenient": false,
+     "tolerant_silent_wrong": false,
+     "tolerant_status": "missing"
+    }
+   ],
+   "critical_fail": true,
+   "tolerant_critical_fail": true,
+   "conversions": []
+  },
+  {
+   "id": "td-014",
+   "category": "time-date",
+   "difficulty": 3,
+   "condition": "clean",
+   "ref": "सोमवार को शाम चार बजे call karna",
+   "hyp": "सोंवार को शाम चार बजे कोल कारना",
+   "wer": 0.42857142857142855,
+   "mer": 0.42857142857142855,
+   "slots": [
+    {
+     "type": "weekday",
+     "value": "mon",
+     "candidates": [],
+     "strict": false,
+     "lenient": false,
+     "silent_wrong": false,
+     "status": "missing",
+     "tolerant_candidates": [],
+     "tolerant_strict": false,
+     "tolerant_lenient": false,
+     "tolerant_silent_wrong": false,
+     "tolerant_status": "missing"
+    },
+    {
+     "type": "time",
+     "value": "16:00",
+     "candidates": [
+      "16:00"
+     ],
+     "strict": true,
+     "lenient": true,
+     "silent_wrong": false,
+     "status": "exact",
+     "tolerant_candidates": [
+      "16:00"
+     ],
+     "tolerant_strict": true,
+     "tolerant_lenient": true,
+     "tolerant_silent_wrong": false,
+     "tolerant_status": "exact"
+    }
+   ],
+   "critical_fail": true,
+   "tolerant_critical_fail": true,
+   "conversions": []
+  },
+  {
+   "id": "td-015",
+   "category": "time-date",
+   "difficulty": 3,
+   "condition": "clean",
+   "ref": "bukhar do din se hai, kal subah das baje doctor se milna hai",
+   "hyp": "भूहार दो दिन से है, कल सुबव दस बजे डोक्ते से मिलना है",
+   "wer": 1.0,
+   "mer": 0.6153846153846154,
+   "slots": [
+    {
+     "type": "time",
+     "value": "10:00",
+     "candidates": [
+      "10:00"
+     ],
+     "strict": true,
+     "lenient": true,
+     "silent_wrong": false,
+     "status": "exact",
+     "tolerant_candidates": [
+      "10:00"
+     ],
+     "tolerant_strict": true,
+     "tolerant_lenient": true,
+     "tolerant_silent_wrong": false,
+     "tolerant_status": "exact"
+    }
+   ],
+   "critical_fail": false,
+   "tolerant_critical_fail": false,
+   "conversions": []
+  },
+  {
+   "id": "td-016",
+   "category": "time-date",
+   "difficulty": 2,
+   "condition": "clean",
+   "ref": "exam ek april ko hai",
+   "hyp": "इच्जा में के अप्रल को है",
+   "wer": 1.2,
+   "mer": 1.0,
+   "slots": [
+    {
+     "type": "date",
+     "value": "01-04",
+     "candidates": [],
+     "strict": false,
+     "lenient": false,
+     "silent_wrong": false,
+     "status": "missing",
+     "tolerant_candidates": [],
+     "tolerant_strict": false,
+     "tolerant_lenient": false,
+     "tolerant_silent_wrong": false,
+     "tolerant_status": "missing"
+    }
+   ],
+   "critical_fail": true,
+   "tolerant_critical_fail": true,
+   "conversions": []
+  },
+  {
+   "id": "td-017",
+   "category": "time-date",
+   "difficulty": 3,
+   "condition": "clean",
+   "ref": "paune baarah baje khaana lagega, teen December ko",
+   "hyp": "अने बारबाजे खाना लगेगा तीं धिसमबको",
+   "wer": 1.0,
+   "mer": 1.0,
+   "slots": [
+    {
+     "type": "time",
+     "value": "11:45",
+     "candidates": [],
+     "strict": false,
+     "lenient": false,
+     "silent_wrong": false,
+     "status": "missing",
+     "tolerant_candidates": [],
+     "tolerant_strict": false,
+     "tolerant_lenient": false,
+     "tolerant_silent_wrong": false,
+     "tolerant_status": "missing"
+    },
+    {
+     "type": "date",
+     "value": "03-12",
+     "candidates": [],
+     "strict": false,
+     "lenient": false,
+     "silent_wrong": false,
+     "status": "missing",
+     "tolerant_candidates": [],
+     "tolerant_strict": false,
+     "tolerant_lenient": false,
+     "tolerant_silent_wrong": false,
+     "tolerant_status": "missing"
+    }
+   ],
+   "critical_fail": true,
+   "tolerant_critical_fail": true,
+   "conversions": []
+  },
+  {
+   "id": "td-018",
+   "category": "time-date",
+   "difficulty": 2,
+   "condition": "clean",
+   "ref": "paanch bajkar bees minute pe train hai",
+   "hyp": "बाच बजगर भीस मिनेट पीट्रेन है",
+   "wer": 1.0,
+   "mer": 0.8571428571428571,
+   "slots": [
+    {
+     "type": "time",
+     "value": "05:20",
+     "candidates": [],
+     "strict": false,
+     "lenient": false,
+     "silent_wrong": false,
+     "status": "missing",
+     "tolerant_candidates": [],
+     "tolerant_strict": false,
+     "tolerant_lenient": false,
+     "tolerant_silent_wrong": false,
+     "tolerant_status": "missing"
+    }
+   ],
+   "critical_fail": true,
+   "tolerant_critical_fail": true,
+   "conversions": []
+  },
+  {
+   "id": "td-019",
+   "category": "time-date",
+   "difficulty": 3,
+   "condition": "clean",
+   "ref": "भाई शुक्रवार को रात नौ बजे मिलते हैं",
+   "hyp": "भाई शुक्रवार को रात नाव बजे मिलते है",
+   "wer": 0.25,
+   "mer": 0.125,
+   "slots": [
+    {
+     "type": "weekday",
+     "value": "fri",
+     "candidates": [
+      "fri"
+     ],
+     "strict": true,
+     "lenient": true,
+     "silent_wrong": false,
+     "status": "exact",
+     "tolerant_candidates": [
+      "fri"
+     ],
+     "tolerant_strict": true,
+     "tolerant_lenient": true,
+     "tolerant_silent_wrong": false,
+     "tolerant_status": "exact"
+    },
+    {
+     "type": "time",
+     "value": "21:00",
+     "candidates": [],
+     "strict": false,
+     "lenient": false,
+     "silent_wrong": false,
+     "status": "missing",
+     "tolerant_candidates": [],
+     "tolerant_strict": false,
+     "tolerant_lenient": false,
+     "tolerant_silent_wrong": false,
+     "tolerant_status": "missing"
+    }
+   ],
+   "critical_fail": true,
+   "tolerant_critical_fail": true,
+   "conversions": [
+    [
+     "नाव",
+     "november"
+    ]
+   ]
+  },
+  {
+   "id": "td-020",
+   "category": "time-date",
+   "difficulty": 2,
+   "condition": "clean",
+   "ref": "20 october ko dopahar ek baje",
+   "hyp": "20 Oktober को दोपहर एक बजे",
+   "wer": 0.8333333333333334,
+   "mer": 0.16666666666666666,
+   "slots": [
+    {
+     "type": "date",
+     "value": "20-10",
+     "candidates": [
+      "20-10"
+     ],
+     "strict": true,
+     "lenient": true,
+     "silent_wrong": false,
+     "status": "exact",
+     "tolerant_candidates": [
+      "20-10"
+     ],
+     "tolerant_strict": true,
+     "tolerant_lenient": true,
+     "tolerant_silent_wrong": false,
+     "tolerant_status": "exact"
+    },
+    {
+     "type": "time",
+     "value": "13:00",
+     "candidates": [
+      "13:00"
+     ],
+     "strict": true,
+     "lenient": true,
+     "silent_wrong": false,
+     "status": "exact",
+     "tolerant_candidates": [
+      "13:00"
+     ],
+     "tolerant_strict": true,
+     "tolerant_lenient": true,
+     "tolerant_silent_wrong": false,
+     "tolerant_status": "exact"
+    }
+   ],
+   "critical_fail": false,
+   "tolerant_critical_fail": false,
+   "conversions": []
+  },
+  {
+   "id": "otp-001",
+   "category": "otp-code",
+   "difficulty": 1,
+   "condition": "clean",
+   "ref": "aapka OTP hai chaar paanch saat do",
+   "hyp": "अपका उटीपी है चार पान्च साथदो",
+   "wer": 1.0,
+   "mer": 0.5714285714285714,
+   "slots": [
+    {
+     "type": "otp",
+     "value": "4572",
+     "candidates": [],
+     "strict": false,
+     "lenient": false,
+     "silent_wrong": false,
+     "status": "missing",
+     "tolerant_candidates": [],
+     "tolerant_strict": false,
+     "tolerant_lenient": false,
+     "tolerant_silent_wrong": false,
+     "tolerant_status": "missing"
+    }
+   ],
+   "critical_fail": true,
+   "tolerant_critical_fail": true,
+   "conversions": []
+  },
+  {
+   "id": "otp-002",
+   "category": "otp-code",
+   "difficulty": 1,
+   "condition": "clean",
+   "ref": "OTP 482910 hai",
+   "hyp": "OTFE 482910 here.",
+   "wer": 0.6666666666666666,
+   "mer": 0.6666666666666666,
+   "slots": [
+    {
+     "type": "otp",
+     "value": "482910",
+     "candidates": [
+      "482910"
+     ],
+     "strict": true,
+     "lenient": true,
+     "silent_wrong": false,
+     "status": "exact",
+     "tolerant_candidates": [
+      "482910"
+     ],
+     "tolerant_strict": true,
+     "tolerant_lenient": true,
+     "tolerant_silent_wrong": false,
+     "tolerant_status": "exact"
+    }
+   ],
+   "critical_fail": false,
+   "tolerant_critical_fail": false,
+   "conversions": []
+  },
+  {
+   "id": "otp-003",
+   "category": "otp-code",
+   "difficulty": 2,
+   "condition": "clean",
+   "ref": "otp bol raha hoon nau double teen chhe shunya ek",
+   "hyp": "अटीपी भोल रहा हून नो धबल ठींचे शूनेक",
+   "wer": 1.0,
+   "mer": 1.0,
+   "slots": [
+    {
+     "type": "otp",
+     "value": "933601",
+     "candidates": [],
+     "strict": false,
+     "lenient": false,
+     "silent_wrong": false,
+     "status": "missing",
+     "tolerant_candidates": [],
+     "tolerant_strict": false,
+     "tolerant_lenient": false,
+     "tolerant_silent_wrong": false,
+     "tolerant_status": "missing"
+    }
+   ],
+   "critical_fail": true,
+   "tolerant_critical_fail": true,
+   "conversions": []
+  },
+  {
+   "id": "otp-004",
+   "category": "otp-code",
+   "difficulty": 2,
+   "condition": "clean",
+   "ref": "code hai triple teen paanch",
+   "hyp": "कोड हे ट्रिपल तीन पान्ज",
+   "wer": 1.0,
+   "mer": 0.6,
+   "slots": [
+    {
+     "type": "otp",
+     "value": "3335",
+     "candidates": [],
+     "strict": false,
+     "lenient": false,
+     "silent_wrong": false,
+     "status": "missing",
+     "tolerant_candidates": [
+      "3335"
+     ],
+     "tolerant_strict": true,
+     "tolerant_lenient": true,
+     "tolerant_silent_wrong": false,
+     "tolerant_status": "exact"
+    }
+   ],
+   "critical_fail": true,
+   "tolerant_critical_fail": false,
+   "conversions": [
+    [
+     "पान्ज",
+     "paanch"
+    ]
+   ]
+  },
+  {
+   "id": "otp-005",
+   "category": "otp-code",
+   "difficulty": 2,
+   "condition": "clean",
+   "ref": "मेरा ओटीपी है सात आठ दो एक नौ चार",
+   "hyp": "मेरा हो तीपी है साथ आत दो एकनो चार",
+   "wer": 0.6666666666666666,
+   "mer": 0.5555555555555556,
+   "slots": [
+    {
+     "type": "otp",
+     "value": "782194",
+     "candidates": [],
+     "strict": false,
+     "lenient": false,
+     "silent_wrong": false,
+     "status": "missing",
+     "tolerant_candidates": [],
+     "tolerant_strict": false,
+     "tolerant_lenient": false,
+     "tolerant_silent_wrong": false,
+     "tolerant_status": "missing"
+    }
+   ],
+   "critical_fail": true,
+   "tolerant_critical_fail": true,
+   "conversions": []
+  },
+  {
+   "id": "otp-006",
+   "category": "otp-code",
+   "difficulty": 3,
+   "condition": "clean",
+   "ref": "OTP aaya hai double aath double saat chhe paanch",
+   "hyp": "OTP आया है, एबल आट एबल साथ शे पान्त",
+   "wer": 0.8888888888888888,
+   "mer": 0.6666666666666666,
+   "slots": [
+    {
+     "type": "otp",
+     "value": "887765",
+     "candidates": [],
+     "strict": false,
+     "lenient": false,
+     "silent_wrong": false,
+     "status": "missing",
+     "tolerant_candidates": [],
+     "tolerant_strict": false,
+     "tolerant_lenient": false,
+     "tolerant_silent_wrong": false,
+     "tolerant_status": "missing"
+    }
+   ],
+   "critical_fail": true,
+   "tolerant_critical_fail": true,
+   "conversions": []
+  },
+  {
+   "id": "otp-007",
+   "category": "otp-code",
+   "difficulty": 2,
+   "condition": "clean",
+   "ref": "verification code 5 5 0 1 hai",
+   "hyp": "verification code 5501 here",
+   "wer": 0.7142857142857143,
+   "mer": 0.7142857142857143,
+   "slots": [
+    {
+     "type": "otp",
+     "value": "5501",
+     "candidates": [
+      "5501"
+     ],
+     "strict": true,
+     "lenient": true,
+     "silent_wrong": false,
+     "status": "exact",
+     "tolerant_candidates": [
+      "5501"
+     ],
+     "tolerant_strict": true,
+     "tolerant_lenient": true,
+     "tolerant_silent_wrong": false,
+     "tolerant_status": "exact"
+    }
+   ],
+   "critical_fail": false,
+   "tolerant_critical_fail": false,
+   "conversions": []
+  },
+  {
+   "id": "otp-008",
+   "category": "otp-code",
+   "difficulty": 3,
+   "condition": "clean",
+   "ref": "PAN hai A B C D E 1 2 3 4 F",
+   "hyp": "Fan Hei ABCDE1234F",
+   "wer": 1.0,
+   "mer": 1.0,
+   "slots": [
+    {
+     "type": "code",
+     "value": "ABCDE1234F",
+     "candidates": [
+      "ABCDE1234F"
+     ],
+     "strict": true,
+     "lenient": true,
+     "silent_wrong": false,
+     "status": "exact",
+     "tolerant_candidates": [
+      "ABCDE1234F"
+     ],
+     "tolerant_strict": true,
+     "tolerant_lenient": true,
+     "tolerant_silent_wrong": false,
+     "tolerant_status": "exact"
+    }
+   ],
+   "critical_fail": false,
+   "tolerant_critical_fail": false,
+   "conversions": []
+  },
+  {
+   "id": "otp-009",
+   "category": "otp-code",
+   "difficulty": 3,
+   "condition": "clean",
+   "ref": "PAN number likhiye A B C P S, chaar teen do ek, K",
+   "hyp": "ॐ ॉ ॉ ॉ ॉ ॉ ॉ ॉ ॉ ॉ ॉ ॉ ॉ ॉ ॉ ॉ ॉ ॉ ॉ ॉ ॉ ॉ ॉ ॉ ॉ ॉ ॉ ॉ ॉ ॉ ॉ ॉ ॉ ॉ ॉ ॉ ॉ ॉ ॉ ॉ ॉ ॉ ॉ ॉ ॉ ॉ ॉ ॉ ॉ ॉ ॉ ॉ ॉ ॉ ॉ ॉ ॉ ॉ ॉ ॉ ॉ ॉ ॉ ॉ ॉ ॉ ॉ ॉ ॉ ॉ ॉ ॉ ॉ ॉ",
+   "wer": 5.6923076923076925,
+   "mer": 5.6923076923076925,
+   "slots": [
+    {
+     "type": "code",
+     "value": "ABCPS4321K",
+     "candidates": [],
+     "strict": false,
+     "lenient": false,
+     "silent_wrong": false,
+     "status": "missing",
+     "tolerant_candidates": [],
+     "tolerant_strict": false,
+     "tolerant_lenient": false,
+     "tolerant_silent_wrong": false,
+     "tolerant_status": "missing"
+    }
+   ],
+   "critical_fail": true,
+   "tolerant_critical_fail": true,
+   "conversions": []
+  },
+  {
+   "id": "otp-010",
+   "category": "otp-code",
+   "difficulty": 3,
+   "condition": "clean",
+   "ref": "IFSC code S B I N zero zero zero one two three four hai",
+   "hyp": "Ifs code SBIN0001234 here.",
+   "wer": 0.9285714285714286,
+   "mer": 0.9285714285714286,
+   "slots": [
+    {
+     "type": "code",
+     "value": "SBIN0001234",
+     "candidates": [
+      "SBIN0001234"
+     ],
+     "strict": true,
+     "lenient": true,
+     "silent_wrong": false,
+     "status": "exact",
+     "tolerant_candidates": [
+      "SBIN0001234"
+     ],
+     "tolerant_strict": true,
+     "tolerant_lenient": true,
+     "tolerant_silent_wrong": false,
+     "tolerant_status": "exact"
+    }
+   ],
+   "critical_fail": false,
+   "tolerant_critical_fail": false,
+   "conversions": []
+  },
+  {
+   "id": "otp-011",
+   "category": "otp-code",
+   "difficulty": 3,
+   "condition": "clean",
+   "ref": "IFSC hai H D F C zero double zero double paanch teen ek",
+   "hyp": "आई आप आश्ची है एज्दी अफ्ची 0-0-0-5-3-1",
+   "wer": 1.0,
+   "mer": 1.0,
+   "slots": [
+    {
+     "type": "code",
+     "value": "HDFC0005531",
+     "candidates": [],
+     "strict": false,
+     "lenient": false,
+     "silent_wrong": false,
+     "status": "missing",
+     "tolerant_candidates": [],
+     "tolerant_strict": false,
+     "tolerant_lenient": false,
+     "tolerant_silent_wrong": false,
+     "tolerant_status": "missing"
+    }
+   ],
+   "critical_fail": true,
+   "tolerant_critical_fail": true,
+   "conversions": [
+    [
+     "अफ्ची",
+     "paanch"
+    ]
+   ]
+  },
+  {
+   "id": "otp-012",
+   "category": "otp-code",
+   "difficulty": 2,
+   "condition": "clean",
+   "ref": "order ID O D 4 5 2 1 9 hai",
+   "hyp": "Order IDOD 45219 here.",
+   "wer": 0.9,
+   "mer": 0.9,
+   "slots": [
+    {
+     "type": "code",
+     "value": "OD45219",
+     "candidates": [],
+     "strict": false,
+     "lenient": false,
+     "silent_wrong": false,
+     "status": "missing",
+     "tolerant_candidates": [],
+     "tolerant_strict": false,
+     "tolerant_lenient": false,
+     "tolerant_silent_wrong": false,
+     "tolerant_status": "missing"
+    }
+   ],
+   "critical_fail": true,
+   "tolerant_critical_fail": true,
+   "conversions": [
+    [
+     "idod",
+     "dedh"
+    ]
+   ]
+  },
+  {
+   "id": "otp-013",
+   "category": "otp-code",
+   "difficulty": 3,
+   "condition": "clean",
+   "ref": "coupon code S A V E 2 0 laga do",
+   "hyp": "coupon code SEVE20Lagado",
+   "wer": 0.8,
+   "mer": 0.8,
+   "slots": [
+    {
+     "type": "code",
+     "value": "SAVE20",
+     "candidates": [
+      "SEVE20LAGADO"
+     ],
+     "strict": false,
+     "lenient": false,
+     "silent_wrong": true,
+     "status": "wrong",
+     "tolerant_candidates": [
+      "SEVE20LAGADO"
+     ],
+     "tolerant_strict": false,
+     "tolerant_lenient": false,
+     "tolerant_silent_wrong": true,
+     "tolerant_status": "wrong"
+    }
+   ],
+   "critical_fail": true,
+   "tolerant_critical_fail": true,
+   "conversions": []
+  },
+  {
+   "id": "otp-014",
+   "category": "otp-code",
+   "difficulty": 2,
+   "condition": "clean",
+   "ref": "tracking number D L V double nine teen char",
+   "hyp": "Tracking number DLV double-19 char",
+   "wer": 0.5555555555555556,
+   "mer": 0.5555555555555556,
+   "slots": [
+    {
+     "type": "code",
+     "value": "DLV9934",
+     "candidates": [],
+     "strict": false,
+     "lenient": false,
+     "silent_wrong": false,
+     "status": "missing",
+     "tolerant_candidates": [],
+     "tolerant_strict": false,
+     "tolerant_lenient": false,
+     "tolerant_silent_wrong": false,
+     "tolerant_status": "missing"
+    }
+   ],
+   "critical_fail": true,
+   "tolerant_critical_fail": true,
+   "conversions": []
+  },
+  {
+   "id": "otp-015",
+   "category": "otp-code",
+   "difficulty": 2,
+   "condition": "clean",
+   "ref": "ऑर्डर आईडी ए एक्स 7 7 3 1",
+   "hyp": "Order ID A 1 7 7 3 1",
+   "wer": 0.5,
+   "mer": 0.5,
+   "slots": [
+    {
+     "type": "code",
+     "value": "AX7731",
+     "candidates": [
+      "A17731"
+     ],
+     "strict": false,
+     "lenient": false,
+     "silent_wrong": true,
+     "status": "wrong",
+     "tolerant_candidates": [
+      "A17731"
+     ],
+     "tolerant_strict": false,
+     "tolerant_lenient": false,
+     "tolerant_silent_wrong": true,
+     "tolerant_status": "wrong"
+    }
+   ],
+   "critical_fail": true,
+   "tolerant_critical_fail": true,
+   "conversions": []
+  },
+  {
+   "id": "cs-001",
+   "category": "code-switch",
+   "difficulty": 1,
+   "condition": "clean",
+   "ref": "please mera mobile recharge fifty rupees ka kar do",
+   "hyp": "प्लीज मेरी मोबाल रीचाज 50 रुपीज का कार्दो",
+   "wer": 1.0,
+   "mer": 1.0,
+   "slots": [
+    {
+     "type": "amount",
+     "value": "50",
+     "candidates": [],
+     "strict": false,
+     "lenient": false,
+     "silent_wrong": false,
+     "status": "missing",
+     "tolerant_candidates": [],
+     "tolerant_strict": false,
+     "tolerant_lenient": false,
+     "tolerant_silent_wrong": false,
+     "tolerant_status": "missing"
+    }
+   ],
+   "critical_fail": true,
+   "tolerant_critical_fail": true,
+   "conversions": []
+  },
+  {
+   "id": "cs-002",
+   "category": "code-switch",
+   "difficulty": 1,
+   "condition": "clean",
+   "ref": "refund kab tak process hoga, two thousand rupees ka tha",
+   "hyp": "रिफन कब तक फ्रोसेस होगा 2,000 रूपीस का था",
+   "wer": 1.0,
+   "mer": 0.9,
+   "slots": [
+    {
+     "type": "amount",
+     "value": "2000",
+     "candidates": [
+      "2000"
+     ],
+     "strict": true,
+     "lenient": true,
+     "silent_wrong": false,
+     "status": "exact",
+     "tolerant_candidates": [
+      "2000"
+     ],
+     "tolerant_strict": true,
+     "tolerant_lenient": true,
+     "tolerant_silent_wrong": false,
+     "tolerant_status": "exact"
+    }
+   ],
+   "critical_fail": false,
+   "tolerant_critical_fail": false,
+   "conversions": [
+    [
+     "रिफन",
+     "rupaye"
+    ]
+   ]
+  },
+  {
+   "id": "cs-003",
+   "category": "code-switch",
+   "difficulty": 2,
+   "condition": "clean",
+   "ref": "मेरा ऑर्डर कल deliver होना था but abhi tak nahi aaya, order ID O D 9 9 1 2 hai",
+   "hyp": "मेरा अडर कल दिलिवर हूना था बत अभी तक नहीं आई आई आई आई अडर अदी अडी नो नो एक दो है",
+   "wer": 0.95,
+   "mer": 0.85,
+   "slots": [
+    {
+     "type": "code",
+     "value": "OD9912",
+     "candidates": [],
+     "strict": false,
+     "lenient": false,
+     "silent_wrong": false,
+     "status": "missing",
+     "tolerant_candidates": [],
+     "tolerant_strict": false,
+     "tolerant_lenient": false,
+     "tolerant_silent_wrong": false,
+     "tolerant_status": "missing"
+    }
+   ],
+   "critical_fail": true,
+   "tolerant_critical_fail": true,
+   "conversions": [
+    [
+     "नो",
+     "nau"
+    ],
+    [
+     "नो",
+     "nau"
+    ]
+   ]
+  },
+  {
+   "id": "cs-004",
+   "category": "code-switch",
+   "difficulty": 2,
+   "condition": "clean",
+   "ref": "appointment ko reschedule kar do to tomorrow, dopahar teen baje",
+   "hyp": "अपोईंट मेंद खो री स्केजूल कर दूटो तमारो, दो पहर तीन बजे",
+   "wer": 1.2,
+   "mer": 1.0,
+   "slots": [
+    {
+     "type": "time",
+     "value": "15:00",
+     "candidates": [
+      "03:00"
+     ],
+     "strict": false,
+     "lenient": false,
+     "silent_wrong": true,
+     "status": "wrong",
+     "tolerant_candidates": [
+      "03:00"
+     ],
+     "tolerant_strict": false,
+     "tolerant_lenient": false,
+     "tolerant_silent_wrong": true,
+     "tolerant_status": "wrong"
+    }
+   ],
+   "critical_fail": true,
+   "tolerant_critical_fail": true,
+   "conversions": [
+    [
+     "पहर",
+     "char"
+    ]
+   ]
+  },
+  {
+   "id": "cs-005",
+   "category": "code-switch",
+   "difficulty": 2,
+   "condition": "clean",
+   "ref": "mujhe ek EMI holiday chahiye, amount hai paanch hazaar",
+   "hyp": "मुझे एक ये मैं होलिटे चाहिये, अमाँन्द है पान चाजार",
+   "wer": 1.1111111111111112,
+   "mer": 0.8888888888888888,
+   "slots": [
+    {
+     "type": "amount",
+     "value": "5000",
+     "candidates": [],
+     "strict": false,
+     "lenient": false,
+     "silent_wrong": false,
+     "status": "missing",
+     "tolerant_candidates": [],
+     "tolerant_strict": false,
+     "tolerant_lenient": false,
+     "tolerant_silent_wrong": false,
+     "tolerant_status": "missing"
+    }
+   ],
+   "critical_fail": true,
+   "tolerant_critical_fail": true,
+   "conversions": []
+  },
+  {
+   "id": "cs-006",
+   "category": "code-switch",
+   "difficulty": 2,
+   "condition": "clean",
+   "ref": "मेरा credit card limit teen lakh का है, usse upar nahi jaana",
+   "hyp": "मेरा क्रेटिट कोड लिमिट टीन लाद का है, और सब आपार नहीं जायना.",
+   "wer": 0.8333333333333334,
+   "mer": 0.6666666666666666,
+   "slots": [
+    {
+     "type": "amount",
+     "value": "300000",
+     "candidates": [],
+     "strict": false,
+     "lenient": false,
+     "silent_wrong": false,
+     "status": "missing",
+     "tolerant_candidates": [],
+     "tolerant_strict": false,
+     "tolerant_lenient": false,
+     "tolerant_silent_wrong": false,
+     "tolerant_status": "missing"
+    }
+   ],
+   "critical_fail": true,
+   "tolerant_critical_fail": true,
+   "conversions": []
+  },
+  {
+   "id": "cs-007",
+   "category": "code-switch",
+   "difficulty": 2,
+   "condition": "clean",
+   "ref": "sir please confirm kar dijiye ki payment saadhe chaar hazaar ki hui hai",
+   "hyp": "سیر فیز کنفرم کار دیجیے کی فیمنٹ سارے چار ہزار کی ہوئی ہے",
+   "wer": 1.0,
+   "mer": 1.0,
+   "slots": [
+    {
+     "type": "amount",
+     "value": "4500",
+     "candidates": [],
+     "strict": false,
+     "lenient": false,
+     "silent_wrong": false,
+     "status": "missing",
+     "tolerant_candidates": [],
+     "tolerant_strict": false,
+     "tolerant_lenient": false,
+     "tolerant_silent_wrong": false,
+     "tolerant_status": "missing"
+    }
+   ],
+   "critical_fail": true,
+   "tolerant_critical_fail": true,
+   "conversions": []
+  },
+  {
+   "id": "cs-008",
+   "category": "code-switch",
+   "difficulty": 3,
+   "condition": "clean",
+   "ref": "meeting ko postpone karte hain, next Monday shaam paune paanch baje",
+   "hyp": "मिٹिंग को फोस्पोन करते हैं नेक्स्ट मुन्दे साम पने पांच भाजे",
+   "wer": 1.0,
+   "mer": 0.7272727272727273,
+   "slots": [
+    {
+     "type": "weekday",
+     "value": "mon",
+     "candidates": [],
+     "strict": false,
+     "lenient": false,
+     "silent_wrong": false,
+     "status": "missing",
+     "tolerant_candidates": [],
+     "tolerant_strict": false,
+     "tolerant_lenient": false,
+     "tolerant_silent_wrong": false,
+     "tolerant_status": "missing"
+    },
+    {
+     "type": "time",
+     "value": "16:45",
+     "candidates": [
+      "04:45"
+     ],
+     "strict": false,
+     "lenient": false,
+     "silent_wrong": true,
+     "status": "wrong",
+     "tolerant_candidates": [
+      "04:45"
+     ],
+     "tolerant_strict": false,
+     "tolerant_lenient": false,
+     "tolerant_silent_wrong": true,
+     "tolerant_status": "wrong"
+    }
+   ],
+   "critical_fail": true,
+   "tolerant_critical_fail": true,
+   "conversions": [
+    [
+     "साम",
+     "shunya"
+    ],
+    [
+     "भाजे",
+     "baje"
+    ]
+   ]
+  },
+  {
+   "id": "cs-009",
+   "category": "code-switch",
+   "difficulty": 2,
+   "condition": "clean",
+   "ref": "app mein login nahi ho raha, verification code hai double paanch shunya teen ek ek",
+   "hyp": "अप में लोगिन नहीं हो रहा, वेरिफिकेशन कोड है धबल पान शुनिती नेकेख",
+   "wer": 1.0,
+   "mer": 0.8666666666666667,
+   "slots": [
+    {
+     "type": "otp",
+     "value": "550311",
+     "candidates": [],
+     "strict": false,
+     "lenient": false,
+     "silent_wrong": false,
+     "status": "missing",
+     "tolerant_candidates": [],
+     "tolerant_strict": false,
+     "tolerant_lenient": false,
+     "tolerant_silent_wrong": false,
+     "tolerant_status": "missing"
+    }
+   ],
+   "critical_fail": true,
+   "tolerant_critical_fail": true,
+   "conversions": []
+  },
+  {
+   "id": "cs-010",
+   "category": "code-switch",
+   "difficulty": 2,
+   "condition": "clean",
+   "ref": "सर, मुझे ek ticket book karni hai Delhi ke liye, pandrah August ki",
+   "hyp": "सर, मुझे एक टिकित भूट करनी है, डलही के लिए, कंद्र अगुस्ट के.",
+   "wer": 0.8461538461538461,
+   "mer": 0.6923076923076923,
+   "slots": [
+    {
+     "type": "date",
+     "value": "15-08",
+     "candidates": [],
+     "strict": false,
+     "lenient": false,
+     "silent_wrong": false,
+     "status": "missing",
+     "tolerant_candidates": [],
+     "tolerant_strict": false,
+     "tolerant_lenient": false,
+     "tolerant_silent_wrong": false,
+     "tolerant_status": "missing"
+    }
+   ],
+   "critical_fail": true,
+   "tolerant_critical_fail": true,
+   "conversions": []
+  },
+  {
+   "id": "cs-011",
+   "category": "code-switch",
+   "difficulty": 3,
+   "condition": "clean",
+   "ref": "my KYC is pending, kya aap mera phone number chhe saat aath nau do teen char paanch ek shunya verify kar sakte hain",
+   "hyp": "My KYC is Fending, क्या अप मेरा फों नमबर 6-7-8-9-2-3-4-5-1 शुन्या वेरिफाइ कर सकते हैं",
+   "wer": 0.8695652173913043,
+   "mer": 0.782608695652174,
+   "slots": [
+    {
+     "type": "phone",
+     "value": "6789234510",
+     "candidates": [
+      "6789234510"
+     ],
+     "strict": true,
+     "lenient": true,
+     "silent_wrong": false,
+     "status": "exact",
+     "tolerant_candidates": [
+      "6789234510"
+     ],
+     "tolerant_strict": true,
+     "tolerant_lenient": true,
+     "tolerant_silent_wrong": false,
+     "tolerant_status": "exact"
+    }
+   ],
+   "critical_fail": false,
+   "tolerant_critical_fail": false,
+   "conversions": []
+  },
+  {
+   "id": "cs-012",
+   "category": "code-switch",
+   "difficulty": 2,
+   "condition": "clean",
+   "ref": "delivery boy ko bol dena ki parcel gate pe chhod de, total ₹1,499 hai",
+   "hyp": "दिलिवरी भोई को बोल देना की फार्सल गेट पे चोड़, तोटल वन तोधन्थ फोर नाइंटी नाइंटी रुपीज है",
+   "wer": 1.2,
+   "mer": 1.1333333333333333,
+   "slots": [
+    {
+     "type": "amount",
+     "value": "1499",
+     "candidates": [],
+     "strict": false,
+     "lenient": false,
+     "silent_wrong": false,
+     "status": "missing",
+     "tolerant_candidates": [],
+     "tolerant_strict": false,
+     "tolerant_lenient": false,
+     "tolerant_silent_wrong": false,
+     "tolerant_status": "missing"
+    }
+   ],
+   "critical_fail": true,
+   "tolerant_critical_fail": true,
+   "conversions": [
+    [
+     "नाइंटी",
+     "unnis"
+    ],
+    [
+     "नाइंटी",
+     "unnis"
+    ]
+   ]
+  },
+  {
+   "id": "cs-013",
+   "category": "code-switch",
+   "difficulty": 3,
+   "condition": "clean",
+   "ref": "aap please call back kariye after paanch baje, I'm in a meeting right now",
+   "hyp": "आप आप फ्लीज खुल बैख करीए after 5 भाजे, I'm in a meeting right now.",
+   "wer": 0.5333333333333333,
+   "mer": 0.5714285714285714,
+   "slots": [
+    {
+     "type": "time",
+     "value": "05:00",
+     "candidates": [],
+     "strict": false,
+     "lenient": false,
+     "silent_wrong": false,
+     "status": "missing",
+     "tolerant_candidates": [
+      "05:00"
+     ],
+     "tolerant_strict": true,
+     "tolerant_lenient": true,
+     "tolerant_silent_wrong": false,
+     "tolerant_status": "exact"
+    }
+   ],
+   "critical_fail": true,
+   "tolerant_critical_fail": false,
+   "conversions": [
+    [
+     "भाजे",
+     "baje"
+    ]
+   ]
+  },
+  {
+   "id": "cs-014",
+   "category": "code-switch",
+   "difficulty": 2,
+   "condition": "clean",
+   "ref": "mera plan upgrade kar do, unlimited wala, dedh sau rupees wala",
+   "hyp": "Mara Flan Upgrade Card Do, Unlimited Wala, Dead 100 Rupees Wala",
+   "wer": 0.45454545454545453,
+   "mer": 0.45454545454545453,
+   "slots": [
+    {
+     "type": "amount",
+     "value": "150",
+     "candidates": [
+      "100"
+     ],
+     "strict": false,
+     "lenient": false,
+     "silent_wrong": true,
+     "status": "wrong",
+     "tolerant_candidates": [
+      "100"
+     ],
+     "tolerant_strict": false,
+     "tolerant_lenient": false,
+     "tolerant_silent_wrong": true,
+     "tolerant_status": "wrong"
+    }
+   ],
+   "critical_fail": true,
+   "tolerant_critical_fail": true,
+   "conversions": [
+    [
+     "dead",
+     "dedh"
+    ]
+   ]
+  },
+  {
+   "id": "cs-015",
+   "category": "code-switch",
+   "difficulty": 3,
+   "condition": "clean",
+   "ref": "वो बोल रहा था कि sau rupaye cashback milega, par abhi tak credit nahi hua",
+   "hyp": "वो बोल रहाता की साव रुपे काश्बात में लगा, पर अभही तक क्रेटिक नहीं हूँँ।",
+   "wer": 0.8666666666666667,
+   "mer": 0.8,
+   "slots": [
+    {
+     "type": "amount",
+     "value": "100",
+     "candidates": [],
+     "strict": false,
+     "lenient": false,
+     "silent_wrong": false,
+     "status": "missing",
+     "tolerant_candidates": [],
+     "tolerant_strict": false,
+     "tolerant_lenient": false,
+     "tolerant_silent_wrong": false,
+     "tolerant_status": "missing"
+    }
+   ],
+   "critical_fail": true,
+   "tolerant_critical_fail": true,
+   "conversions": []
+  },
+  {
+   "id": "cs-016",
+   "category": "code-switch",
+   "difficulty": 2,
+   "condition": "clean",
+   "ref": "yaar, can you transfer paanch sau rupaye abhi? urgent hai",
+   "hyp": "यार खेन यू त्रान्स्वर पान्थ सो रुपे अभी अजिन्त है",
+   "wer": 1.0,
+   "mer": 0.8,
+   "slots": [
+    {
+     "type": "amount",
+     "value": "500",
+     "candidates": [],
+     "strict": false,
+     "lenient": false,
+     "silent_wrong": false,
+     "status": "missing",
+     "tolerant_candidates": [],
+     "tolerant_strict": false,
+     "tolerant_lenient": false,
+     "tolerant_silent_wrong": false,
+     "tolerant_status": "missing"
+    }
+   ],
+   "critical_fail": true,
+   "tolerant_critical_fail": true,
+   "conversions": []
+  },
+  {
+   "id": "cs-017",
+   "category": "code-switch",
+   "difficulty": 3,
+   "condition": "clean",
+   "ref": "mera name Rohan Verma hai, spelling R O H A N",
+   "hyp": "Maranam Rohan Verma here, Spelling R-O-A-J-N.",
+   "wer": 0.45454545454545453,
+   "mer": 0.45454545454545453,
+   "slots": [
+    {
+     "type": "name",
+     "value": "Rohan Verma",
+     "candidates": [
+      "rohan verma"
+     ],
+     "strict": true,
+     "lenient": true,
+     "silent_wrong": false,
+     "status": "exact",
+     "tolerant_candidates": [
+      "rohan verma"
+     ],
+     "tolerant_strict": true,
+     "tolerant_lenient": true,
+     "tolerant_silent_wrong": false,
+     "tolerant_status": "exact"
+    }
+   ],
+   "critical_fail": false,
+   "tolerant_critical_fail": false,
+   "conversions": []
+  },
+  {
+   "id": "cs-018",
+   "category": "code-switch",
+   "difficulty": 2,
+   "condition": "clean",
+   "ref": "booking confirm hai for twelve December",
+   "hyp": "Booking confirmed here for 12 December",
+   "wer": 0.5,
+   "mer": 0.5,
+   "slots": [
+    {
+     "type": "date",
+     "value": "12-12",
+     "candidates": [
+      "12-12"
+     ],
+     "strict": true,
+     "lenient": true,
+     "silent_wrong": false,
+     "status": "exact",
+     "tolerant_candidates": [
+      "12-12"
+     ],
+     "tolerant_strict": true,
+     "tolerant_lenient": true,
+     "tolerant_silent_wrong": false,
+     "tolerant_status": "exact"
+    }
+   ],
+   "critical_fail": false,
+   "tolerant_critical_fail": false,
+   "conversions": []
+  },
+  {
+   "id": "cs-019",
+   "category": "code-switch",
+   "difficulty": 3,
+   "condition": "clean",
+   "ref": "dekho bhai, dinner ka reservation raat ke aath baje ka hai, table for four log",
+   "hyp": "देखो भाई दिनर क्या रेजवेशन राद के आत बजे का है तेबल फोर लोग",
+   "wer": 1.0,
+   "mer": 0.7333333333333333,
+   "slots": [
+    {
+     "type": "time",
+     "value": "20:00",
+     "candidates": [
+      "08:00"
+     ],
+     "strict": false,
+     "lenient": false,
+     "silent_wrong": true,
+     "status": "wrong",
+     "tolerant_candidates": [
+      "08:00"
+     ],
+     "tolerant_strict": false,
+     "tolerant_lenient": false,
+     "tolerant_silent_wrong": true,
+     "tolerant_status": "wrong"
+    }
+   ],
+   "critical_fail": true,
+   "tolerant_critical_fail": true,
+   "conversions": []
+  },
+  {
+   "id": "cs-020",
+   "category": "code-switch",
+   "difficulty": 2,
+   "condition": "clean",
+   "ref": "please ek kaam karo, mera data pack saadhe teen sau rupaye ka activate kar do",
+   "hyp": "प्लीस काम करो मेरा डेटा पैक साभे तीन सो रुपाये का अक्तिवेट कर दो",
+   "wer": 1.0,
+   "mer": 0.8,
+   "slots": [
+    {
+     "type": "amount",
+     "value": "350",
+     "candidates": [],
+     "strict": false,
+     "lenient": false,
+     "silent_wrong": false,
+     "status": "missing",
+     "tolerant_candidates": [
+      "300"
+     ],
+     "tolerant_strict": false,
+     "tolerant_lenient": false,
+     "tolerant_silent_wrong": true,
+     "tolerant_status": "wrong"
+    }
+   ],
+   "critical_fail": true,
+   "tolerant_critical_fail": true,
+   "conversions": [
+    [
+     "सो",
+     "sau"
+    ]
+   ]
+  },
+  {
+   "id": "nm-001",
+   "category": "name-entity",
+   "difficulty": 1,
+   "condition": "clean",
+   "ref": "mera naam Rahul Sharma hai",
+   "hyp": "मेरा नाम राहुल सर्मा है",
+   "wer": 1.0,
+   "mer": 0.8,
+   "slots": [
+    {
+     "type": "name",
+     "value": "Rahul Sharma",
+     "candidates": [
+      "rahul"
+     ],
+     "strict": false,
+     "lenient": false,
+     "silent_wrong": true,
+     "status": "wrong",
+     "tolerant_candidates": [
+      "rahul"
+     ],
+     "tolerant_strict": false,
+     "tolerant_lenient": false,
+     "tolerant_silent_wrong": true,
+     "tolerant_status": "wrong"
+    }
+   ],
+   "critical_fail": true,
+   "tolerant_critical_fail": true,
+   "conversions": []
+  },
+  {
+   "id": "nm-002",
+   "category": "name-entity",
+   "difficulty": 1,
+   "condition": "clean",
+   "ref": "मेरा नाम प्रिया गुप्ता है",
+   "hyp": "मेरा नाम प्रियागुत्त है",
+   "wer": 0.4,
+   "mer": 0.4,
+   "slots": [
+    {
+     "type": "name",
+     "value": "Priya Gupta",
+     "candidates": [],
+     "strict": false,
+     "lenient": false,
+     "silent_wrong": false,
+     "status": "missing",
+     "tolerant_candidates": [],
+     "tolerant_strict": false,
+     "tolerant_lenient": false,
+     "tolerant_silent_wrong": false,
+     "tolerant_status": "missing"
+    }
+   ],
+   "critical_fail": true,
+   "tolerant_critical_fail": true,
+   "conversions": []
+  },
+  {
+   "id": "nm-003",
+   "category": "name-entity",
+   "difficulty": 2,
+   "condition": "clean",
+   "ref": "main Suresh Iyer bol raha hoon",
+   "hyp": "میں سوریش آئیر بول رہا ہوں گے",
+   "wer": 1.1666666666666667,
+   "mer": 1.1666666666666667,
+   "slots": [
+    {
+     "type": "name",
+     "value": "Suresh Iyer",
+     "candidates": [],
+     "strict": false,
+     "lenient": false,
+     "silent_wrong": false,
+     "status": "missing",
+     "tolerant_candidates": [],
+     "tolerant_strict": false,
+     "tolerant_lenient": false,
+     "tolerant_silent_wrong": false,
+     "tolerant_status": "missing"
+    }
+   ],
+   "critical_fail": true,
+   "tolerant_critical_fail": true,
+   "conversions": []
+  },
+  {
+   "id": "nm-004",
+   "category": "name-entity",
+   "difficulty": 2,
+   "condition": "clean",
+   "ref": "booking Mohammed Irfan ke naam pe kar do",
+   "hyp": "بکنگ محمد ارفان کے نام پے کار دو",
+   "wer": 1.0,
+   "mer": 1.0,
+   "slots": [
+    {
+     "type": "name",
+     "value": "Mohammed Irfan",
+     "candidates": [],
+     "strict": false,
+     "lenient": false,
+     "silent_wrong": false,
+     "status": "missing",
+     "tolerant_candidates": [],
+     "tolerant_strict": false,
+     "tolerant_lenient": false,
+     "tolerant_silent_wrong": false,
+     "tolerant_status": "missing"
+    }
+   ],
+   "critical_fail": true,
+   "tolerant_critical_fail": true,
+   "conversions": []
+  },
+  {
+   "id": "nm-005",
+   "category": "name-entity",
+   "difficulty": 2,
+   "condition": "clean",
+   "ref": "mujhe Tata Motors ke showroom ka address chahiye",
+   "hyp": "मुजे ताता मोटर्स के शोरूम का अदरस चाहिये",
+   "wer": 1.0,
+   "mer": 1.0,
+   "slots": [
+    {
+     "type": "name",
+     "value": "Tata Motors",
+     "candidates": [],
+     "strict": false,
+     "lenient": false,
+     "silent_wrong": false,
+     "status": "missing",
+     "tolerant_candidates": [],
+     "tolerant_strict": false,
+     "tolerant_lenient": false,
+     "tolerant_silent_wrong": false,
+     "tolerant_status": "missing"
+    }
+   ],
+   "critical_fail": true,
+   "tolerant_critical_fail": true,
+   "conversions": []
+  },
+  {
+   "id": "nm-006",
+   "category": "name-entity",
+   "difficulty": 2,
+   "condition": "clean",
+   "ref": "delivery Lajpat Nagar mein karni hai",
+   "hyp": "दिलिवरी लाजपत नगर में करनी है",
+   "wer": 1.0,
+   "mer": 0.8333333333333334,
+   "slots": [
+    {
+     "type": "name",
+     "value": "Lajpat Nagar",
+     "candidates": [
+      "lajpat nagar"
+     ],
+     "strict": true,
+     "lenient": true,
+     "silent_wrong": false,
+     "status": "exact",
+     "tolerant_candidates": [
+      "lajpat nagar"
+     ],
+     "tolerant_strict": true,
+     "tolerant_lenient": true,
+     "tolerant_silent_wrong": false,
+     "tolerant_status": "exact"
+    }
+   ],
+   "critical_fail": false,
+   "tolerant_critical_fail": false,
+   "conversions": []
+  },
+  {
+   "id": "nm-007",
+   "category": "name-entity",
+   "difficulty": 3,
+   "condition": "clean",
+   "ref": "पार्सल अमित वर्मा के नाम से भेजना",
+   "hyp": "अपार्शल अमित वर्मा के नाम से भेजना",
+   "wer": 0.14285714285714285,
+   "mer": 0.14285714285714285,
+   "slots": [
+    {
+     "type": "name",
+     "value": "Amit Verma",
+     "candidates": [
+      "amit verma"
+     ],
+     "strict": true,
+     "lenient": true,
+     "silent_wrong": false,
+     "status": "exact",
+     "tolerant_candidates": [
+      "amit verma"
+     ],
+     "tolerant_strict": true,
+     "tolerant_lenient": true,
+     "tolerant_silent_wrong": false,
+     "tolerant_status": "exact"
+    }
+   ],
+   "critical_fail": false,
+   "tolerant_critical_fail": false,
+   "conversions": []
+  },
+  {
+   "id": "nm-008",
+   "category": "name-entity",
+   "difficulty": 2,
+   "condition": "clean",
+   "ref": "maine Flipkart se order kiya tha",
+   "hyp": "مین فلیپ کارٹ سے اوڑر کیا تھا",
+   "wer": 1.1666666666666667,
+   "mer": 1.1666666666666667,
+   "slots": [
+    {
+     "type": "name",
+     "value": "Flipkart",
+     "candidates": [],
+     "strict": false,
+     "lenient": false,
+     "silent_wrong": false,
+     "status": "missing",
+     "tolerant_candidates": [],
+     "tolerant_strict": false,
+     "tolerant_lenient": false,
+     "tolerant_silent_wrong": false,
+     "tolerant_status": "missing"
+    }
+   ],
+   "critical_fail": true,
+   "tolerant_critical_fail": true,
+   "conversions": []
+  },
+  {
+   "id": "nm-009",
+   "category": "name-entity",
+   "difficulty": 3,
+   "condition": "clean",
+   "ref": "Mrs Deepika Menon se baat karni hai",
+   "hyp": "MRS दिपिका मेनन से बात करनी है",
+   "wer": 0.8571428571428571,
+   "mer": 0.7142857142857143,
+   "slots": [
+    {
+     "type": "name",
+     "value": "Deepika Menon",
+     "candidates": [
+      "menon"
+     ],
+     "strict": false,
+     "lenient": false,
+     "silent_wrong": true,
+     "status": "wrong",
+     "tolerant_candidates": [
+      "menon"
+     ],
+     "tolerant_strict": false,
+     "tolerant_lenient": false,
+     "tolerant_silent_wrong": true,
+     "tolerant_status": "wrong"
+    }
+   ],
+   "critical_fail": true,
+   "tolerant_critical_fail": true,
+   "conversions": []
+  },
+  {
+   "id": "nm-010",
+   "category": "name-entity",
+   "difficulty": 2,
+   "condition": "clean",
+   "ref": "hamara office Bengaluru mein hai",
+   "hyp": "हमारा अफिस बेंगलुरू में है.",
+   "wer": 1.0,
+   "mer": 0.8,
+   "slots": [
+    {
+     "type": "name",
+     "value": "Bengaluru",
+     "candidates": [],
+     "strict": false,
+     "lenient": false,
+     "silent_wrong": false,
+     "status": "missing",
+     "tolerant_candidates": [],
+     "tolerant_strict": false,
+     "tolerant_lenient": false,
+     "tolerant_silent_wrong": false,
+     "tolerant_status": "missing"
+    }
+   ],
+   "critical_fail": true,
+   "tolerant_critical_fail": true,
+   "conversions": []
+  },
+  {
+   "id": "nm-011",
+   "category": "name-entity",
+   "difficulty": 3,
+   "condition": "clean",
+   "ref": "रोहित सिंह राठौड़ से मिलना है",
+   "hyp": "रोहिट सिंग राखावर से मिलना है",
+   "wer": 0.5,
+   "mer": 0.5,
+   "slots": [
+    {
+     "type": "name",
+     "value": "Rohit Singh Rathore",
+     "candidates": [],
+     "strict": false,
+     "lenient": false,
+     "silent_wrong": false,
+     "status": "missing",
+     "tolerant_candidates": [],
+     "tolerant_strict": false,
+     "tolerant_lenient": false,
+     "tolerant_silent_wrong": false,
+     "tolerant_status": "missing"
+    }
+   ],
+   "critical_fail": true,
+   "tolerant_critical_fail": true,
+   "conversions": []
+  },
+  {
+   "id": "nm-012",
+   "category": "name-entity",
+   "difficulty": 2,
+   "condition": "clean",
+   "ref": "account holder ka naam Anjali Nair hai",
+   "hyp": "अकाउन्त होल्दा का नाम अंजली नायर है",
+   "wer": 1.0,
+   "mer": 0.8571428571428571,
+   "slots": [
+    {
+     "type": "name",
+     "value": "Anjali Nair",
+     "candidates": [
+      "nair"
+     ],
+     "strict": false,
+     "lenient": false,
+     "silent_wrong": true,
+     "status": "wrong",
+     "tolerant_candidates": [
+      "nair"
+     ],
+     "tolerant_strict": false,
+     "tolerant_lenient": false,
+     "tolerant_silent_wrong": true,
+     "tolerant_status": "wrong"
+    }
+   ],
+   "critical_fail": true,
+   "tolerant_critical_fail": true,
+   "conversions": []
+  },
+  {
+   "id": "nm-013",
+   "category": "name-entity",
+   "difficulty": 2,
+   "condition": "clean",
+   "ref": "delivery executive ka naam Karthik Reddy hai",
+   "hyp": "Delivery Executive का नाम कार्टिक रेदी है",
+   "wer": 0.7142857142857143,
+   "mer": 0.5714285714285714,
+   "slots": [
+    {
+     "type": "name",
+     "value": "Karthik Reddy",
+     "candidates": [],
+     "strict": false,
+     "lenient": false,
+     "silent_wrong": false,
+     "status": "missing",
+     "tolerant_candidates": [],
+     "tolerant_strict": false,
+     "tolerant_lenient": false,
+     "tolerant_silent_wrong": false,
+     "tolerant_status": "missing"
+    }
+   ],
+   "critical_fail": true,
+   "tolerant_critical_fail": true,
+   "conversions": []
+  },
+  {
+   "id": "nm-014",
+   "category": "name-entity",
+   "difficulty": 2,
+   "condition": "clean",
+   "ref": "mera ghar Kothrud mein hai",
+   "hyp": "मेरा गर कोत्रुद में है",
+   "wer": 1.0,
+   "mer": 0.8,
+   "slots": [
+    {
+     "type": "name",
+     "value": "Kothrud",
+     "candidates": [],
+     "strict": false,
+     "lenient": false,
+     "silent_wrong": false,
+     "status": "missing",
+     "tolerant_candidates": [],
+     "tolerant_strict": false,
+     "tolerant_lenient": false,
+     "tolerant_silent_wrong": false,
+     "tolerant_status": "missing"
+    }
+   ],
+   "critical_fail": true,
+   "tolerant_critical_fail": true,
+   "conversions": []
+  },
+  {
+   "id": "nm-015",
+   "category": "name-entity",
+   "difficulty": 3,
+   "condition": "clean",
+   "ref": "appointment Dr Ananya Banerjee ke saath hai",
+   "hyp": "अपाईट में दुक्त अनिन्या बैनार जी के साथ है",
+   "wer": 1.2857142857142858,
+   "mer": 1.1428571428571428,
+   "slots": [
+    {
+     "type": "name",
+     "value": "Ananya Banerjee",
+     "candidates": [],
+     "strict": false,
+     "lenient": false,
+     "silent_wrong": false,
+     "status": "missing",
+     "tolerant_candidates": [],
+     "tolerant_strict": false,
+     "tolerant_lenient": false,
+     "tolerant_silent_wrong": false,
+     "tolerant_status": "missing"
+    }
+   ],
+   "critical_fail": true,
+   "tolerant_critical_fail": true,
+   "conversions": []
+  },
+  {
+   "id": "cf-001",
+   "category": "confirm-negation",
+   "difficulty": 1,
+   "condition": "clean",
+   "ref": "haan bilkul theek hai",
+   "hyp": "ہاں بالکل ٹک ہے",
+   "wer": 1.0,
+   "mer": 1.0,
+   "slots": [
+    {
+     "type": "confirm",
+     "value": "yes",
+     "candidates": [],
+     "strict": false,
+     "lenient": false,
+     "silent_wrong": false,
+     "status": "missing",
+     "tolerant_candidates": [],
+     "tolerant_strict": false,
+     "tolerant_lenient": false,
+     "tolerant_silent_wrong": false,
+     "tolerant_status": "missing"
+    }
+   ],
+   "critical_fail": true,
+   "tolerant_critical_fail": true,
+   "conversions": []
+  },
+  {
+   "id": "cf-002",
+   "category": "confirm-negation",
+   "difficulty": 1,
+   "condition": "clean",
+   "ref": "nahi, abhi nahi",
+   "hyp": "नहीं अभी नहीं",
+   "wer": 1.0,
+   "mer": 0.3333333333333333,
+   "slots": [
+    {
+     "type": "confirm",
+     "value": "no",
+     "candidates": [
+      "no"
+     ],
+     "strict": true,
+     "lenient": true,
+     "silent_wrong": false,
+     "status": "exact",
+     "tolerant_candidates": [
+      "no"
+     ],
+     "tolerant_strict": true,
+     "tolerant_lenient": true,
+     "tolerant_silent_wrong": false,
+     "tolerant_status": "exact"
+    }
+   ],
+   "critical_fail": false,
+   "tolerant_critical_fail": false,
+   "conversions": []
+  },
+  {
+   "id": "cf-003",
+   "category": "confirm-negation",
+   "difficulty": 1,
+   "condition": "clean",
+   "ref": "हाँ हाँ ठीक है, kar do",
+   "hyp": "हा, हा, तीख है, कादो",
+   "wer": 0.8333333333333334,
+   "mer": 0.8333333333333334,
+   "slots": [
+    {
+     "type": "confirm",
+     "value": "yes",
+     "candidates": [],
+     "strict": false,
+     "lenient": false,
+     "silent_wrong": false,
+     "status": "missing",
+     "tolerant_candidates": [],
+     "tolerant_strict": false,
+     "tolerant_lenient": false,
+     "tolerant_silent_wrong": false,
+     "tolerant_status": "missing"
+    }
+   ],
+   "critical_fail": true,
+   "tolerant_critical_fail": true,
+   "conversions": []
+  },
+  {
+   "id": "cf-004",
+   "category": "confirm-negation",
+   "difficulty": 2,
+   "condition": "clean",
+   "ref": "nahi nahi, cancel mat karo",
+   "hyp": "नहीं नहीं क्यन्सल मैट करो",
+   "wer": 1.0,
+   "mer": 0.6,
+   "slots": [
+    {
+     "type": "confirm",
+     "value": "no",
+     "candidates": [
+      "no"
+     ],
+     "strict": true,
+     "lenient": true,
+     "silent_wrong": false,
+     "status": "exact",
+     "tolerant_candidates": [
+      "no"
+     ],
+     "tolerant_strict": true,
+     "tolerant_lenient": true,
+     "tolerant_silent_wrong": false,
+     "tolerant_status": "exact"
+    }
+   ],
+   "critical_fail": false,
+   "tolerant_critical_fail": false,
+   "conversions": []
+  },
+  {
+   "id": "cf-005",
+   "category": "confirm-negation",
+   "difficulty": 2,
+   "condition": "clean",
+   "ref": "nahi, cancel nahi karna, order rehne do",
+   "hyp": "नहीं, क्यन्सल नहीं करन, अड़र अने दू।",
+   "wer": 1.0,
+   "mer": 0.7142857142857143,
+   "slots": [
+    {
+     "type": "confirm",
+     "value": "no",
+     "candidates": [
+      "no"
+     ],
+     "strict": true,
+     "lenient": true,
+     "silent_wrong": false,
+     "status": "exact",
+     "tolerant_candidates": [
+      "no"
+     ],
+     "tolerant_strict": true,
+     "tolerant_lenient": true,
+     "tolerant_silent_wrong": false,
+     "tolerant_status": "exact"
+    }
+   ],
+   "critical_fail": false,
+   "tolerant_critical_fail": false,
+   "conversions": []
+  },
+  {
+   "id": "cf-006",
+   "category": "confirm-negation",
+   "difficulty": 2,
+   "condition": "clean",
+   "ref": "ji haan, ye number sahi hai",
+   "hyp": "जीहान ये नमब सही है",
+   "wer": 1.0,
+   "mer": 0.8333333333333334,
+   "slots": [
+    {
+     "type": "confirm",
+     "value": "yes",
+     "candidates": [],
+     "strict": false,
+     "lenient": false,
+     "silent_wrong": false,
+     "status": "missing",
+     "tolerant_candidates": [],
+     "tolerant_strict": false,
+     "tolerant_lenient": false,
+     "tolerant_silent_wrong": false,
+     "tolerant_status": "missing"
+    }
+   ],
+   "critical_fail": true,
+   "tolerant_critical_fail": true,
+   "conversions": []
+  },
+  {
+   "id": "cf-007",
+   "category": "confirm-negation",
+   "difficulty": 3,
+   "condition": "clean",
+   "ref": "haan... matlab nahi, abhi mat bhejiye",
+   "hyp": "हान मत्लब नहीं, अभी मैद भेजिये",
+   "wer": 1.0,
+   "mer": 0.8333333333333334,
+   "slots": [
+    {
+     "type": "confirm",
+     "value": "no",
+     "candidates": [
+      "no"
+     ],
+     "strict": true,
+     "lenient": true,
+     "silent_wrong": false,
+     "status": "exact",
+     "tolerant_candidates": [
+      "no"
+     ],
+     "tolerant_strict": true,
+     "tolerant_lenient": true,
+     "tolerant_silent_wrong": false,
+     "tolerant_status": "exact"
+    }
+   ],
+   "critical_fail": false,
+   "tolerant_critical_fail": false,
+   "conversions": []
+  },
+  {
+   "id": "cf-008",
+   "category": "confirm-negation",
+   "difficulty": 2,
+   "condition": "clean",
+   "ref": "नहीं नहीं, गलत नंबर है",
+   "hyp": "नहीं नहीं गलत नंबर है",
+   "wer": 0.0,
+   "mer": 0.0,
+   "slots": [
+    {
+     "type": "confirm",
+     "value": "no",
+     "candidates": [
+      "no"
+     ],
+     "strict": true,
+     "lenient": true,
+     "silent_wrong": false,
+     "status": "exact",
+     "tolerant_candidates": [
+      "no"
+     ],
+     "tolerant_strict": true,
+     "tolerant_lenient": true,
+     "tolerant_silent_wrong": false,
+     "tolerant_status": "exact"
+    }
+   ],
+   "critical_fail": false,
+   "tolerant_critical_fail": false,
+   "conversions": []
+  },
+  {
+   "id": "cf-009",
+   "category": "confirm-negation",
+   "difficulty": 2,
+   "condition": "clean",
+   "ref": "bilkul nahi, maine ye order kiya hi nahi",
+   "hyp": "बिल्कुल नही, में ये अड़क्या हाई नहीं",
+   "wer": 1.0,
+   "mer": 0.625,
+   "slots": [
+    {
+     "type": "confirm",
+     "value": "no",
+     "candidates": [
+      "no"
+     ],
+     "strict": true,
+     "lenient": true,
+     "silent_wrong": false,
+     "status": "exact",
+     "tolerant_candidates": [
+      "no"
+     ],
+     "tolerant_strict": true,
+     "tolerant_lenient": true,
+     "tolerant_silent_wrong": false,
+     "tolerant_status": "exact"
+    }
+   ],
+   "critical_fail": false,
+   "tolerant_critical_fail": false,
+   "conversions": []
+  },
+  {
+   "id": "cf-010",
+   "category": "confirm-negation",
+   "difficulty": 2,
+   "condition": "clean",
+   "ref": "yes yes, go ahead aur payment kar do",
+   "hyp": "Yes yes go ahead or fame and kardu",
+   "wer": 0.5,
+   "mer": 0.5,
+   "slots": [
+    {
+     "type": "confirm",
+     "value": "yes",
+     "candidates": [
+      "yes"
+     ],
+     "strict": true,
+     "lenient": true,
+     "silent_wrong": false,
+     "status": "exact",
+     "tolerant_candidates": [
+      "yes"
+     ],
+     "tolerant_strict": true,
+     "tolerant_lenient": true,
+     "tolerant_silent_wrong": false,
+     "tolerant_status": "exact"
+    }
+   ],
+   "critical_fail": false,
+   "tolerant_critical_fail": false,
+   "conversions": []
+  },
+  {
+   "id": "cf-011",
+   "category": "confirm-negation",
+   "difficulty": 3,
+   "condition": "clean",
+   "ref": "umm... haan theek hai, kar dijiye",
+   "hyp": "आम, हान तिक है कर दिजिये",
+   "wer": 1.0,
+   "mer": 0.8333333333333334,
+   "slots": [
+    {
+     "type": "confirm",
+     "value": "yes",
+     "candidates": [],
+     "strict": false,
+     "lenient": false,
+     "silent_wrong": false,
+     "status": "missing",
+     "tolerant_candidates": [],
+     "tolerant_strict": false,
+     "tolerant_lenient": false,
+     "tolerant_silent_wrong": false,
+     "tolerant_status": "missing"
+    }
+   ],
+   "critical_fail": true,
+   "tolerant_critical_fail": true,
+   "conversions": []
+  },
+  {
+   "id": "cf-012",
+   "category": "confirm-negation",
+   "difficulty": 3,
+   "condition": "clean",
+   "ref": "nahi nahi, theek hai, rehne do",
+   "hyp": "नहीं नहीं, तीक है रहने दू",
+   "wer": 1.0,
+   "mer": 0.5,
+   "slots": [
+    {
+     "type": "confirm",
+     "value": "no",
+     "candidates": [
+      "no"
+     ],
+     "strict": true,
+     "lenient": true,
+     "silent_wrong": false,
+     "status": "exact",
+     "tolerant_candidates": [
+      "no"
+     ],
+     "tolerant_strict": true,
+     "tolerant_lenient": true,
+     "tolerant_silent_wrong": false,
+     "tolerant_status": "exact"
+    }
+   ],
+   "critical_fail": false,
+   "tolerant_critical_fail": false,
+   "conversions": []
+  },
+  {
+   "id": "cf-013",
+   "category": "confirm-negation",
+   "difficulty": 2,
+   "condition": "clean",
+   "ref": "haan haan, bilkul, pakka confirm hai",
+   "hyp": "हान, हान, बिल्कुल पक्का कनफर्म है",
+   "wer": 1.0,
+   "mer": 0.5,
+   "slots": [
+    {
+     "type": "confirm",
+     "value": "yes",
+     "candidates": [
+      "yes"
+     ],
+     "strict": true,
+     "lenient": true,
+     "silent_wrong": false,
+     "status": "exact",
+     "tolerant_candidates": [
+      "yes"
+     ],
+     "tolerant_strict": true,
+     "tolerant_lenient": true,
+     "tolerant_silent_wrong": false,
+     "tolerant_status": "exact"
+    }
+   ],
+   "critical_fail": false,
+   "tolerant_critical_fail": false,
+   "conversions": []
+  },
+  {
+   "id": "cf-014",
+   "category": "confirm-negation",
+   "difficulty": 3,
+   "condition": "clean",
+   "ref": "arre nahi, cancel nahi karna, wo toh chalne do",
+   "hyp": "अरे नही खेंसल नहीं करन, वो तो चलने दू।",
+   "wer": 1.0,
+   "mer": 0.6666666666666666,
+   "slots": [
+    {
+     "type": "confirm",
+     "value": "no",
+     "candidates": [
+      "no"
+     ],
+     "strict": true,
+     "lenient": true,
+     "silent_wrong": false,
+     "status": "exact",
+     "tolerant_candidates": [
+      "no"
+     ],
+     "tolerant_strict": true,
+     "tolerant_lenient": true,
+     "tolerant_silent_wrong": false,
+     "tolerant_status": "exact"
+    }
+   ],
+   "critical_fail": false,
+   "tolerant_critical_fail": false,
+   "conversions": []
+  },
+  {
+   "id": "cf-015",
+   "category": "confirm-negation",
+   "difficulty": 2,
+   "condition": "clean",
+   "ref": "ji nahi, mujhe ye plan nahi chahiye",
+   "hyp": "जी नहीं, मुझे ये फ्लैन नहीं चाहें",
+   "wer": 1.0,
+   "mer": 0.5714285714285714,
+   "slots": [
+    {
+     "type": "confirm",
+     "value": "no",
+     "candidates": [
+      "no"
+     ],
+     "strict": true,
+     "lenient": true,
+     "silent_wrong": false,
+     "status": "exact",
+     "tolerant_candidates": [
+      "no"
+     ],
+     "tolerant_strict": true,
+     "tolerant_lenient": true,
+     "tolerant_silent_wrong": false,
+     "tolerant_status": "exact"
+    }
+   ],
+   "critical_fail": false,
+   "tolerant_critical_fail": false,
+   "conversions": []
+  },
+  {
+   "id": "sc-001",
+   "category": "self-correction-bargein",
+   "difficulty": 1,
+   "condition": "clean",
+   "ref": "mujhe tees... nahi chaalis kilo chahiye",
+   "hyp": "मुजे तीस, नहीं चालिस खिलो चाहिये",
+   "wer": 1.0,
+   "mer": 0.6666666666666666,
+   "slots": [
+    {
+     "type": "correction",
+     "value": "40",
+     "candidates": [
+      "30"
+     ],
+     "strict": false,
+     "lenient": false,
+     "silent_wrong": true,
+     "status": "wrong",
+     "tolerant_candidates": [
+      "30"
+     ],
+     "tolerant_strict": false,
+     "tolerant_lenient": false,
+     "tolerant_silent_wrong": true,
+     "tolerant_status": "wrong"
+    }
+   ],
+   "critical_fail": true,
+   "tolerant_critical_fail": true,
+   "conversions": []
+  },
+  {
+   "id": "sc-002",
+   "category": "self-correction-bargein",
+   "difficulty": 2,
+   "condition": "clean",
+   "ref": "order paanch... matlab saat items ka hai",
+   "hyp": "अडर पांच मतलप सात अटेंस का है",
+   "wer": 1.0,
+   "mer": 0.5714285714285714,
+   "slots": [
+    {
+     "type": "correction",
+     "value": "7",
+     "candidates": [
+      "5",
+      "7"
+     ],
+     "strict": false,
+     "lenient": true,
+     "silent_wrong": false,
+     "status": "found_not_first",
+     "tolerant_candidates": [
+      "5",
+      "7"
+     ],
+     "tolerant_strict": false,
+     "tolerant_lenient": true,
+     "tolerant_silent_wrong": false,
+     "tolerant_status": "found_not_first"
+    }
+   ],
+   "critical_fail": true,
+   "tolerant_critical_fail": true,
+   "conversions": [
+    [
+     "अडर",
+     "dedh"
+    ]
+   ]
+  },
+  {
+   "id": "sc-003",
+   "category": "self-correction-bargein",
+   "difficulty": 2,
+   "condition": "clean",
+   "ref": "mera bill do sau... nahi, teen sau rupaye ka hai",
+   "hyp": "मैर बिल्दुसाव नहीं, तीन सो रुपे का है",
+   "wer": 1.0,
+   "mer": 0.6,
+   "slots": [
+    {
+     "type": "amount",
+     "value": "300",
+     "candidates": [],
+     "strict": false,
+     "lenient": false,
+     "silent_wrong": false,
+     "status": "missing",
+     "tolerant_candidates": [
+      "300"
+     ],
+     "tolerant_strict": true,
+     "tolerant_lenient": true,
+     "tolerant_silent_wrong": false,
+     "tolerant_status": "exact"
+    }
+   ],
+   "critical_fail": true,
+   "tolerant_critical_fail": false,
+   "conversions": [
+    [
+     "सो",
+     "sau"
+    ]
+   ]
+  },
+  {
+   "id": "sc-004",
+   "category": "self-correction-bargein",
+   "difficulty": 2,
+   "condition": "clean",
+   "ref": "umm, wo, delivery teen baje... sorry, chaar baje karwa do",
+   "hyp": "U.M. V.O. delivery team Bajay sorry 4 Bajay Kharwadu",
+   "wer": 1.0,
+   "mer": 1.0,
+   "slots": [
+    {
+     "type": "time",
+     "value": "04:00",
+     "candidates": [],
+     "strict": false,
+     "lenient": false,
+     "silent_wrong": false,
+     "status": "missing",
+     "tolerant_candidates": [
+      "04:00"
+     ],
+     "tolerant_strict": true,
+     "tolerant_lenient": true,
+     "tolerant_silent_wrong": false,
+     "tolerant_status": "exact"
+    }
+   ],
+   "critical_fail": true,
+   "tolerant_critical_fail": false,
+   "conversions": [
+    [
+     "bajay",
+     "baje"
+    ]
+   ]
+  },
+  {
+   "id": "sc-005",
+   "category": "self-correction-bargein",
+   "difficulty": 3,
+   "condition": "clean",
+   "ref": "ticket das... nahi nahi, bees chahiye, matlab bees hi lena hai",
+   "hyp": "किकि 10 नहीं नहीं, 20 चाहिये, मतलब 20 हाई लेना है",
+   "wer": 1.0,
+   "mer": 0.6363636363636364,
+   "slots": [
+    {
+     "type": "correction",
+     "value": "20",
+     "candidates": [
+      "20"
+     ],
+     "strict": true,
+     "lenient": true,
+     "silent_wrong": false,
+     "status": "exact",
+     "tolerant_candidates": [
+      "20"
+     ],
+     "tolerant_strict": true,
+     "tolerant_lenient": true,
+     "tolerant_silent_wrong": false,
+     "tolerant_status": "exact"
+    }
+   ],
+   "critical_fail": false,
+   "tolerant_critical_fail": false,
+   "conversions": []
+  },
+  {
+   "id": "sc-006",
+   "category": "self-correction-bargein",
+   "difficulty": 2,
+   "condition": "clean",
+   "ref": "मुझे पाँच सौ... नहीं नहीं, सात सौ रुपये वापस चाहिए",
+   "hyp": "मुजे पाज्सो, नहीं नहीं, साथसो रुपे वापस चाहिये",
+   "wer": 0.7,
+   "mer": 0.6,
+   "slots": [
+    {
+     "type": "amount",
+     "value": "700",
+     "candidates": [],
+     "strict": false,
+     "lenient": false,
+     "silent_wrong": false,
+     "status": "missing",
+     "tolerant_candidates": [],
+     "tolerant_strict": false,
+     "tolerant_lenient": false,
+     "tolerant_silent_wrong": false,
+     "tolerant_status": "missing"
+    }
+   ],
+   "critical_fail": true,
+   "tolerant_critical_fail": true,
+   "conversions": []
+  },
+  {
+   "id": "sc-007",
+   "category": "self-correction-bargein",
+   "difficulty": 3,
+   "condition": "clean",
+   "ref": "wo.. umm.. account mein ek lakh... matlab paanch lakh rupaye the",
+   "hyp": "वो अम अकाउत में एक लैक मतलब पांच लैक रुपेद",
+   "wer": 1.0,
+   "mer": 0.45454545454545453,
+   "slots": [
+    {
+     "type": "amount",
+     "value": "500000",
+     "candidates": [
+      "500000"
+     ],
+     "strict": true,
+     "lenient": true,
+     "silent_wrong": false,
+     "status": "exact",
+     "tolerant_candidates": [
+      "500000"
+     ],
+     "tolerant_strict": true,
+     "tolerant_lenient": true,
+     "tolerant_silent_wrong": false,
+     "tolerant_status": "exact"
+    }
+   ],
+   "critical_fail": false,
+   "tolerant_critical_fail": false,
+   "conversions": []
+  },
+  {
+   "id": "sc-008",
+   "category": "self-correction-bargein",
+   "difficulty": 2,
+   "condition": "clean",
+   "ref": "kal subah aath baje... nahi, nau baje ki meeting rakhiye",
+   "hyp": "कल सुब आत भाजे, नहीं नव भाजे की मिटिंग रखिये",
+   "wer": 1.0,
+   "mer": 0.8,
+   "slots": [
+    {
+     "type": "time",
+     "value": "09:00",
+     "candidates": [],
+     "strict": false,
+     "lenient": false,
+     "silent_wrong": false,
+     "status": "missing",
+     "tolerant_candidates": [
+      "08:00"
+     ],
+     "tolerant_strict": false,
+     "tolerant_lenient": false,
+     "tolerant_silent_wrong": true,
+     "tolerant_status": "wrong"
+    }
+   ],
+   "critical_fail": true,
+   "tolerant_critical_fail": true,
+   "conversions": [
+    [
+     "भाजे",
+     "baje"
+    ]
+   ]
+  },
+  {
+   "id": "sc-009",
+   "category": "self-correction-bargein",
+   "difficulty": 3,
+   "condition": "clean",
+   "ref": "chaar, nahi paanch, nahi nahi, chhe... haan chhe tickets",
+   "hyp": "चार, नहीं पांच, नहीं नहीं, सिएचेची, हांचे टिकट्ट्ट्ट्ट्ट्ट्",
+   "wer": 1.0,
+   "mer": 0.4444444444444444,
+   "slots": [
+    {
+     "type": "correction",
+     "value": "6",
+     "candidates": [
+      "5"
+     ],
+     "strict": false,
+     "lenient": false,
+     "silent_wrong": true,
+     "status": "wrong",
+     "tolerant_candidates": [
+      "5"
+     ],
+     "tolerant_strict": false,
+     "tolerant_lenient": false,
+     "tolerant_silent_wrong": true,
+     "tolerant_status": "wrong"
+    }
+   ],
+   "critical_fail": true,
+   "tolerant_critical_fail": true,
+   "conversions": []
+  },
+  {
+   "id": "sc-010",
+   "category": "self-correction-bargein",
+   "difficulty": 2,
+   "condition": "clean",
+   "ref": "mera amount pachas hazaar tha, sorry, paintalis hazaar",
+   "hyp": "میرا اماؤنٹ پیچز ہزار تھا، سوری، فینٹیلس ہزار",
+   "wer": 1.0,
+   "mer": 1.0,
+   "slots": [
+    {
+     "type": "amount",
+     "value": "45000",
+     "candidates": [],
+     "strict": false,
+     "lenient": false,
+     "silent_wrong": false,
+     "status": "missing",
+     "tolerant_candidates": [],
+     "tolerant_strict": false,
+     "tolerant_lenient": false,
+     "tolerant_silent_wrong": false,
+     "tolerant_status": "missing"
+    }
+   ],
+   "critical_fail": true,
+   "tolerant_critical_fail": true,
+   "conversions": []
+  },
+  {
+   "id": "sc-011",
+   "category": "self-correction-bargein",
+   "difficulty": 3,
+   "condition": "clean",
+   "ref": "ruko ruko, ek minute, number galat bol diya, sattar... nahi satrah",
+   "hyp": "रूको रूको एक मिनेट नमब गलत बूल दिया, संट नहीं सत्रा",
+   "wer": 1.0,
+   "mer": 0.8181818181818182,
+   "slots": [
+    {
+     "type": "correction",
+     "value": "17",
+     "candidates": [
+      "1"
+     ],
+     "strict": false,
+     "lenient": false,
+     "silent_wrong": true,
+     "status": "wrong",
+     "tolerant_candidates": [
+      "1"
+     ],
+     "tolerant_strict": false,
+     "tolerant_lenient": false,
+     "tolerant_silent_wrong": true,
+     "tolerant_status": "wrong"
+    }
+   ],
+   "critical_fail": true,
+   "tolerant_critical_fail": true,
+   "conversions": [
+    [
+     "रूको",
+     "december"
+    ]
+   ]
+  },
+  {
+   "id": "sc-012",
+   "category": "self-correction-bargein",
+   "difficulty": 2,
+   "condition": "clean",
+   "ref": "mujhe ek... mmm... nahi do packet dahi chahiye",
+   "hyp": "मुजे एक अमम, नहीं दूप्टाकित दही चाहें।",
+   "wer": 1.0,
+   "mer": 0.75,
+   "slots": [
+    {
+     "type": "correction",
+     "value": "2",
+     "candidates": [
+      "1"
+     ],
+     "strict": false,
+     "lenient": false,
+     "silent_wrong": true,
+     "status": "wrong",
+     "tolerant_candidates": [
+      "1"
+     ],
+     "tolerant_strict": false,
+     "tolerant_lenient": false,
+     "tolerant_silent_wrong": true,
+     "tolerant_status": "wrong"
+    }
+   ],
+   "critical_fail": true,
+   "tolerant_critical_fail": true,
+   "conversions": []
+  },
+  {
+   "id": "sc-013",
+   "category": "self-correction-bargein",
+   "difficulty": 3,
+   "condition": "clean",
+   "ref": "सर तीन... नहीं नहीं, चार बजे का slot चाहिए",
+   "hyp": "सर तीन, नहीं नहीं, चार बजे का स्लोग चाहिये",
+   "wer": 0.2222222222222222,
+   "mer": 0.2222222222222222,
+   "slots": [
+    {
+     "type": "time",
+     "value": "04:00",
+     "candidates": [
+      "04:00"
+     ],
+     "strict": true,
+     "lenient": true,
+     "silent_wrong": false,
+     "status": "exact",
+     "tolerant_candidates": [
+      "04:00"
+     ],
+     "tolerant_strict": true,
+     "tolerant_lenient": true,
+     "tolerant_silent_wrong": false,
+     "tolerant_status": "exact"
+    }
+   ],
+   "critical_fail": false,
+   "tolerant_critical_fail": false,
+   "conversions": [
+    [
+     "सर",
+     "saadhe"
+    ]
+   ]
+  },
+  {
+   "id": "sc-014",
+   "category": "self-correction-bargein",
+   "difficulty": 3,
+   "condition": "clean",
+   "ref": "sixty, no wait, fifteen, matlab fifteen percent discount chahiye",
+   "hyp": "16.08, 15.15% discount chahi",
+   "wer": 0.8888888888888888,
+   "mer": 0.8888888888888888,
+   "slots": [
+    {
+     "type": "correction",
+     "value": "15",
+     "candidates": [],
+     "strict": false,
+     "lenient": false,
+     "silent_wrong": false,
+     "status": "missing",
+     "tolerant_candidates": [],
+     "tolerant_strict": false,
+     "tolerant_lenient": false,
+     "tolerant_silent_wrong": false,
+     "tolerant_status": "missing"
+    }
+   ],
+   "critical_fail": true,
+   "tolerant_critical_fail": true,
+   "conversions": []
+  },
+  {
+   "id": "sc-015",
+   "category": "self-correction-bargein",
+   "difficulty": 2,
+   "condition": "clean",
+   "ref": "hello... uh... haan, mera order do... nahi teen item ka hai",
+   "hyp": "हलो, अहान मेरा अड़ू नहीं तीन अईतम का है",
+   "wer": 1.0,
+   "mer": 0.7272727272727273,
+   "slots": [
+    {
+     "type": "correction",
+     "value": "3",
+     "candidates": [
+      "3"
+     ],
+     "strict": true,
+     "lenient": true,
+     "silent_wrong": false,
+     "status": "exact",
+     "tolerant_candidates": [
+      "3"
+     ],
+     "tolerant_strict": true,
+     "tolerant_lenient": true,
+     "tolerant_silent_wrong": false,
+     "tolerant_status": "exact"
+    }
+   ],
+   "critical_fail": false,
+   "tolerant_critical_fail": false,
+   "conversions": []
+  }
+ ],
+ "aggregate": {
+  "overall": {
+   "n_scenarios": 150,
+   "n_slots": 155,
+   "strict_acc": 0.3032258064516129,
+   "lenient_acc": 0.3096774193548387,
+   "silent_wrong_rate": 0.10967741935483871,
+   "critical_fail_rate": 0.7066666666666667,
+   "mean_wer": 0.9615046346568086,
+   "mean_mer": 0.7841428177297742,
+   "tolerant_acc": 0.3741935483870968,
+   "tolerant_lenient_acc": 0.38064516129032255,
+   "tolerant_silent_wrong_rate": 0.11612903225806452,
+   "tolerant_critical_fail_rate": 0.6333333333333333,
+   "strict_ci": [
+    0.22929936305732485,
+    0.37254901960784315
+   ],
+   "tolerant_ci": [
+    0.2893081761006289,
+    0.44805194805194803
+   ]
+  },
+  "by_category": {
+   "amount": {
+    "n_scenarios": 30,
+    "n_slots": 30,
+    "strict_acc": 0.3,
+    "lenient_acc": 0.3,
+    "silent_wrong_rate": 0.1,
+    "critical_fail_rate": 0.7,
+    "mean_wer": 0.959047619047619,
+    "mean_mer": 0.7436243386243385,
+    "tolerant_acc": 0.43333333333333335,
+    "tolerant_lenient_acc": 0.43333333333333335,
+    "tolerant_silent_wrong_rate": 0.1,
+    "tolerant_critical_fail_rate": 0.5666666666666667,
+    "strict_ci": [
+     0.13333333333333333,
+     0.4666666666666667
+    ],
+    "tolerant_ci": [
+     0.26666666666666666,
+     0.6
+    ]
+   },
+   "code-switch": {
+    "n_scenarios": 20,
+    "n_slots": 21,
+    "strict_acc": 0.19047619047619047,
+    "lenient_acc": 0.19047619047619047,
+    "silent_wrong_rate": 0.19047619047619047,
+    "critical_fail_rate": 0.8,
+    "mean_wer": 0.8909627208540252,
+    "mean_mer": 0.7810798742320482,
+    "tolerant_acc": 0.23809523809523808,
+    "tolerant_lenient_acc": 0.23809523809523808,
+    "tolerant_silent_wrong_rate": 0.23809523809523808,
+    "tolerant_critical_fail_rate": 0.75,
+    "strict_ci": [
+     0.045454545454545456,
+     0.38095238095238093
+    ],
+    "tolerant_ci": [
+     0.08333333333333333,
+     0.42857142857142855
+    ]
+   },
+   "confirm-negation": {
+    "n_scenarios": 15,
+    "n_slots": 15,
+    "strict_acc": 0.7333333333333333,
+    "lenient_acc": 0.7333333333333333,
+    "silent_wrong_rate": 0.0,
+    "critical_fail_rate": 0.26666666666666666,
+    "mean_wer": 0.888888888888889,
+    "mean_mer": 0.6229365079365079,
+    "tolerant_acc": 0.7333333333333333,
+    "tolerant_lenient_acc": 0.7333333333333333,
+    "tolerant_silent_wrong_rate": 0.0,
+    "tolerant_critical_fail_rate": 0.26666666666666666,
+    "strict_ci": [
+     0.4666666666666667,
+     0.9333333333333333
+    ],
+    "tolerant_ci": [
+     0.4666666666666667,
+     0.9333333333333333
+    ]
+   },
+   "name-entity": {
+    "n_scenarios": 15,
+    "n_slots": 15,
+    "strict_acc": 0.13333333333333333,
+    "lenient_acc": 0.13333333333333333,
+    "silent_wrong_rate": 0.2,
+    "critical_fail_rate": 0.8666666666666667,
+    "mean_wer": 0.8822222222222222,
+    "mean_mer": 0.7930158730158731,
+    "tolerant_acc": 0.13333333333333333,
+    "tolerant_lenient_acc": 0.13333333333333333,
+    "tolerant_silent_wrong_rate": 0.2,
+    "tolerant_critical_fail_rate": 0.8666666666666667,
+    "strict_ci": [
+     0.0,
+     0.3333333333333333
+    ],
+    "tolerant_ci": [
+     0.0,
+     0.3333333333333333
+    ]
+   },
+   "otp-code": {
+    "n_scenarios": 15,
+    "n_slots": 15,
+    "strict_acc": 0.26666666666666666,
+    "lenient_acc": 0.26666666666666666,
+    "silent_wrong_rate": 0.13333333333333333,
+    "critical_fail_rate": 0.7333333333333333,
+    "mean_wer": 1.1541961741961742,
+    "mean_mer": 1.076735856735857,
+    "tolerant_acc": 0.3333333333333333,
+    "tolerant_lenient_acc": 0.3333333333333333,
+    "tolerant_silent_wrong_rate": 0.13333333333333333,
+    "tolerant_critical_fail_rate": 0.6666666666666666,
+    "strict_ci": [
+     0.06666666666666667,
+     0.4666666666666667
+    ],
+    "tolerant_ci": [
+     0.13333333333333333,
+     0.6
+    ]
+   },
+   "phone": {
+    "n_scenarios": 20,
+    "n_slots": 20,
+    "strict_acc": 0.25,
+    "lenient_acc": 0.25,
+    "silent_wrong_rate": 0.0,
+    "critical_fail_rate": 0.75,
+    "mean_wer": 1.0899526862026863,
+    "mean_mer": 0.9476297313797314,
+    "tolerant_acc": 0.25,
+    "tolerant_lenient_acc": 0.25,
+    "tolerant_silent_wrong_rate": 0.0,
+    "tolerant_critical_fail_rate": 0.75,
+    "strict_ci": [
+     0.05,
+     0.45
+    ],
+    "tolerant_ci": [
+     0.05,
+     0.45
+    ]
+   },
+   "self-correction-bargein": {
+    "n_scenarios": 15,
+    "n_slots": 15,
+    "strict_acc": 0.26666666666666666,
+    "lenient_acc": 0.3333333333333333,
+    "silent_wrong_rate": 0.26666666666666666,
+    "critical_fail_rate": 0.7333333333333333,
+    "mean_wer": 0.9207407407407407,
+    "mean_mer": 0.6786676286676286,
+    "tolerant_acc": 0.4,
+    "tolerant_lenient_acc": 0.4666666666666667,
+    "tolerant_silent_wrong_rate": 0.3333333333333333,
+    "tolerant_critical_fail_rate": 0.6,
+    "strict_ci": [
+     0.06666666666666667,
+     0.5333333333333333
+    ],
+    "tolerant_ci": [
+     0.13333333333333333,
+     0.6666666666666666
+    ]
+   },
+   "time-date": {
+    "n_scenarios": 20,
+    "n_slots": 24,
+    "strict_acc": 0.3333333333333333,
+    "lenient_acc": 0.3333333333333333,
+    "silent_wrong_rate": 0.041666666666666664,
+    "critical_fail_rate": 0.75,
+    "mean_wer": 0.9072619047619048,
+    "mean_mer": 0.6584081196581196,
+    "tolerant_acc": 0.4583333333333333,
+    "tolerant_lenient_acc": 0.4583333333333333,
+    "tolerant_silent_wrong_rate": 0.0,
+    "tolerant_critical_fail_rate": 0.6,
+    "strict_ci": [
+     0.14285714285714285,
+     0.5217391304347826
+    ],
+    "tolerant_ci": [
+     0.2608695652173913,
+     0.6666666666666666
+    ]
+   }
+  },
+  "by_difficulty": {
+   "1": {
+    "n_scenarios": 25,
+    "n_slots": 25,
+    "strict_acc": 0.36,
+    "lenient_acc": 0.36,
+    "silent_wrong_rate": 0.12,
+    "critical_fail_rate": 0.64,
+    "mean_wer": 1.024142857142857,
+    "mean_mer": 0.8498461538461538,
+    "tolerant_acc": 0.44,
+    "tolerant_lenient_acc": 0.44,
+    "tolerant_silent_wrong_rate": 0.08,
+    "tolerant_critical_fail_rate": 0.56
+   },
+   "2": {
+    "n_scenarios": 78,
+    "n_slots": 79,
+    "strict_acc": 0.27848101265822783,
+    "lenient_acc": 0.2911392405063291,
+    "silent_wrong_rate": 0.08860759493670886,
+    "critical_fail_rate": 0.7307692307692307,
+    "mean_wer": 0.9281002117540579,
+    "mean_mer": 0.7369123397969551,
+    "tolerant_acc": 0.35443037974683544,
+    "tolerant_lenient_acc": 0.3670886075949367,
+    "tolerant_silent_wrong_rate": 0.11392405063291139,
+    "tolerant_critical_fail_rate": 0.6538461538461539
+   },
+   "3": {
+    "n_scenarios": 47,
+    "n_slots": 51,
+    "strict_acc": 0.3137254901960784,
+    "lenient_acc": 0.3137254901960784,
+    "silent_wrong_rate": 0.13725490196078433,
+    "critical_fail_rate": 0.7021276595744681,
+    "mean_wer": 0.9836235585773051,
+    "mean_mer": 0.8275767299819103,
+    "tolerant_acc": 0.37254901960784315,
+    "tolerant_lenient_acc": 0.37254901960784315,
+    "tolerant_silent_wrong_rate": 0.13725490196078433,
+    "tolerant_critical_fail_rate": 0.6382978723404256
+   }
+  },
+  "by_condition": {
+   "clean": {
+    "n_scenarios": 150,
+    "n_slots": 155,
+    "strict_acc": 0.3032258064516129,
+    "lenient_acc": 0.3096774193548387,
+    "silent_wrong_rate": 0.10967741935483871,
+    "critical_fail_rate": 0.7066666666666667,
+    "mean_wer": 0.9615046346568086,
+    "mean_mer": 0.7841428177297742,
+    "tolerant_acc": 0.3741935483870968,
+    "tolerant_lenient_acc": 0.38064516129032255,
+    "tolerant_silent_wrong_rate": 0.11612903225806452,
+    "tolerant_critical_fail_rate": 0.6333333333333333
+   }
+  }
+ }
+}
