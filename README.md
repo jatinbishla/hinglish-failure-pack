@@ -114,7 +114,7 @@ failurepack/synth.py, degrade.py        TTS audio generator and telephone-style 
 recording/                              own-voice recording kit (guide, record sheet generator)
 examples/                               sample hypotheses, faster-whisper runner, model comparison script
 results/                                three-model scores, reports, hypotheses, COMPARISON.md
-docs/                                   ATLAS.md
+docs/                                   ATLAS.md, DESIGN.md
 tests/                                  pytest, no network
 ```
 
@@ -135,6 +135,7 @@ Slot accuracy on clean audio (copied from `results/COMPARISON.md`):
 - [`results/scores/`](results/scores/): score JSON files
 - [`results/hyps/`](results/hyps/): hypothesis files
 - [`docs/ATLAS.md`](docs/ATLAS.md): atlas of the failure patterns
+- [`docs/DESIGN.md`](docs/DESIGN.md): how the pack is built and why
 
 These numbers are a probe, not a leaderboard.
 They show which kinds of values break, not which model is better.
@@ -142,7 +143,7 @@ Do not rank models on them.
 
 ## Running a local model
 
-`examples/run_faster_whisper.py` transcribes the synthetic audio with faster-whisper, and `examples/compare_models.py` turns several score files into one comparison report. Usage, options and file naming are in [`examples/README.md`](examples/README.md). Virtualenvs (`.venv/`, `.venv-asr/`) and `.claude/` are local only and not part of the repository.
+`examples/run_faster_whisper.py` transcribes the synthetic audio with faster-whisper, and `examples/compare_models.py` turns several score files into one comparison report. Usage, options and file naming are in [`examples/README.md`](examples/README.md).
 
 ## License
 
